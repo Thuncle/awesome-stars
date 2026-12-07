@@ -128,7 +128,7 @@ NOTES = {
     "sherlock-project/sherlock": "",
     "Lakr233/vphone-cli": "",
     "Oldcircle/geo-sleuth": "",
-    "heartleo/zlib": "",
+    "heartleo/zlib": "电子书下载，推送至微信读书",
     "jackwener/wx-cli-again": "",
     "beilunyang/openhongguo": "",
     "sohzm/winedroid": "",
