@@ -20,13 +20,13 @@
 ## Agent 与编排
 
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/  
-  <sub>`Python` · ⭐71627</sub>  
+  <sub>`Python` · ⭐71647</sub>  
   > 备注：待补充
 - [swjybky/deepwrite](https://github.com/swjybky/deepwrite) — 深度专门用于写作的Harness智能体  
   <sub>`TypeScript` · ⭐831</sub>  
   > 备注：待补充
 - [cloveric/tarobird](https://github.com/cloveric/tarobird) — Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and ot…  
-  <sub>`TypeScript` · ⭐451</sub>  
+  <sub>`TypeScript` · ⭐453</sub>  
   > 备注：待补充
 - [oil-oil/oil-delegate](https://github.com/oil-oil/oil-delegate) — 一句话把任务交给合适的 Agent：统一调用 8 种 CLI Agent，支持静默扫描、默认选择与原会话续接。  
   <sub>`Python` · ⭐96</sub>  
@@ -41,28 +41,28 @@
 ## AI 技能与 MCP
 
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM…  
-  <sub>`TypeScript` · ⭐96902</sub>  
-  > 备注：待补充
+  <sub>`TypeScript` · ⭐96923</sub>  
+  > 备注：写HTML，渲染MP4
 - [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) — AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alte…  
-  <sub>`Python` · ⭐48053</sub>  
+  <sub>`Python` · ⭐48059</sub>  
   > 备注：待补充
 - [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) — MCP for xiaohongshu.com  
-  <sub>`Go` · ⭐17512</sub>  
+  <sub>`Go` · ⭐17520</sub>  
   > 备注：待补充
 - [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) — 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。  
-  <sub>`Python` · ⭐14395</sub>  
+  <sub>`Python` · ⭐14397</sub>  
   > 备注：待补充
 - [SXP-Simon/Panache](https://github.com/SXP-Simon/Panache) — 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Pa…  
-  <sub>`Rust` · ⭐996</sub>  
+  <sub>`Rust` · ⭐1002</sub>  
   > 备注：待补充
 
 ## AI 模型与底层
 
 - [mrdoob/three.js](https://github.com/mrdoob/three.js) — JavaScript 3D Library.  
-  <sub>`JavaScript` · ⭐120576</sub>  
+  <sub>`JavaScript` · ⭐120578</sub>  
   > 备注：待补充
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &…  
-  <sub>`Assembly` · ⭐6500</sub>  
+  <sub>`Assembly` · ⭐6509</sub>  
   > 备注：待补充
 - [beixiaocai/cface](https://github.com/beixiaocai/cface) — 人脸视觉开源框架 人脸检测/人脸识别/活体检测/人脸属性  
   <sub>`Python` · ⭐68</sub>  
@@ -71,16 +71,16 @@
 ## Android 应用
 
 - [thtbee/nectarlink](https://github.com/thtbee/nectarlink) — Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.  
-  <sub>`Rust` · ⭐8952</sub>  
+  <sub>`Rust` · ⭐8963</sub>  
   > 备注：待补充
 - [BryceWG/BiBi-Keyboard](https://github.com/BryceWG/BiBi-Keyboard) — 说点啥（BiBi Keyboard）:一个基于 Kotlin 的 Android 平台的 LLM 与 ASR 语音输入法键盘应用 An LLM ASR voice input method keyboard application for the Android platform…  
-  <sub>`Kotlin` · ⭐952</sub>  
+  <sub>`Kotlin` · ⭐953</sub>  
   > 备注：待补充
 - [businiaoyo/paperfly-stage](https://github.com/businiaoyo/paperfly-stage) — 纸飞工作台 · PaperFly Stage｜把应用切到台前，在 Android 平板上实时换卡、分屏，或用 12 种布局同时操作最多四个应用。  
-  <sub>`Java` · ⭐260</sub>  
+  <sub>`Java` · ⭐262</sub>  
   > 备注：待补充
 - [WWRJ3321/IRIDIS](https://github.com/WWRJ3321/IRIDIS) — IRIDIS是个一站式安卓本地AI平台 让本地AI快人一步走进用户的手机里  
-  <sub>`Kotlin` · ⭐224</sub>  
+  <sub>`Kotlin` · ⭐225</sub>  
   > 备注：待补充
 - [dengxuezhao/TypeFree](https://github.com/dengxuezhao/TypeFree) — Android 原生「AI 语音 + librime 码表/拼音全键盘」双引擎输入法与全局悬浮胶囊 | Native Kotlin + Compose BYOK AI Voice & Rime Keyboard  
   <sub>`Kotlin` · ⭐133</sub>  
@@ -104,10 +104,10 @@
 ## 效率与知识管理
 
 - [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your lapt…  
-  <sub>`C#` · ⭐2392</sub>  
+  <sub>`C#` · ⭐2427</sub>  
   > 备注：待补充
 - [LastKnightCoder/editor](https://github.com/LastKnightCoder/editor) — Markdown 编辑器，尝试实现可见即可得  
-  <sub>`TypeScript` · ⭐169</sub>  
+  <sub>`TypeScript` · ⭐170</sub>  
   > 备注：待补充
 - [kenanlian/obsidian-card-workspace](https://github.com/kenanlian/obsidian-card-workspace)  
   <sub>`TypeScript` · ⭐35</sub>  
@@ -128,7 +128,7 @@
 ## 内容创作与媒体
 
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视…  
-  <sub>`Python` · ⭐16894</sub>  
+  <sub>`Python` · ⭐16913</sub>  
   > 备注：待补充
 - [NEKOparapa/AiNiee](https://github.com/NEKOparapa/AiNiee) — 一款专注于 AI 多模态翻译的工具，一键自动翻译 RPG/SLG 游戏、Epub/TXT 小说、PDF/Word/MD 文档、Srt/Ass/Vtt 字幕，以及漫画图片、音频与视频等内容。  
   <sub>`Python` · ⭐6587</sub>  
@@ -137,25 +137,25 @@
   <sub>`JavaScript` · ⭐2800</sub>  
   > 备注：待补充
 - [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) — Open a video. Subtitles follow. Windows player with live dual-language subtitles.  
-  <sub>`C#` · ⭐1751</sub>  
+  <sub>`C#` · ⭐1753</sub>  
   > 备注：待补充
 - [madrays/trackferry](https://github.com/madrays/trackferry) — 小爱点歌，飞牛曲库优先  
-  <sub>`Go` · ⭐227</sub>  
+  <sub>`Go` · ⭐228</sub>  
   > 备注：待补充
 
 ## 命令行与系统工具
 
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) — Hunt down social media accounts by username across social networks  
-  <sub>`Python` · ⭐121782</sub>  
+  <sub>`Python` · ⭐121792</sub>  
   > 备注：待补充
 - [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) — Run a virtual iPhone on an Apple Silicon Mac.  
   <sub>`Swift` · ⭐17303</sub>  
   > 备注：待补充
 - [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and show…  
-  <sub>`Python` · ⭐8284</sub>  
+  <sub>`Python` · ⭐8287</sub>  
   > 备注：待补充
 - [heartleo/zlib](https://github.com/heartleo/zlib) — A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.  
-  <sub>`Go` · ⭐5348</sub>  
+  <sub>`Go` · ⭐5350</sub>  
   > 备注：待补充
 - [jackwener/wx-cli-again](https://github.com/jackwener/wx-cli-again) — WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli  
   <sub>`Rust` · ⭐1193</sub>  
@@ -170,28 +170,28 @@
 ## 浏览器与界面增强
 
 - [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) — GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)  
-  <sub>`JavaScript` · ⭐40144</sub>  
+  <sub>`JavaScript` · ⭐40153</sub>  
   > 备注：待补充
 - [itorr/nbnhhsh](https://github.com/itorr/nbnhhsh) — 😩「能不能好好说话？」 拼音首字母缩写翻译工具  
   <sub>`JavaScript` · ⭐6300</sub>  
   > 备注：待补充
 - [ziyuanhuishequ/release-downloader](https://github.com/ziyuanhuishequ/release-downloader) — 批量下载 GitHub Release 并自动归档：免安装 exe（Windows/macOS）+ 浏览器扩展（Chrome/Edge/Firefox）。扩展国内免魔法直连 GitHub，下载走 20 条加速线路池 + 多线程分片，实测可破50M/S  
-  <sub>`JavaScript` · ⭐321</sub>  
+  <sub>`JavaScript` · ⭐322</sub>  
   > 备注：待补充
 
 ## 其他
 
 - [public-apis/public-apis](https://github.com/public-apis/public-apis) — A collective list of free APIs  
-  <sub>`Python` · ⭐503419</sub>  
+  <sub>`Python` · ⭐503423</sub>  
   > 备注：待补充
 - [julyx10/lap](https://github.com/julyx10/lap) — An offline-first photo manager for large local libraries  
-  <sub>`Rust` · ⭐4692</sub>  
+  <sub>`Rust` · ⭐4693</sub>  
   > 备注：待补充
 - [Hypostasis-Cat/HypoMux](https://github.com/Hypostasis-Cat/HypoMux) — CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and m…  
-  <sub>`Go` · ⭐4296</sub>  
+  <sub>`Go` · ⭐4297</sub>  
   > 备注：待补充
 - [jark006/JarkViewer](https://github.com/jark006/JarkViewer) — 一款简约且飞快的看图软件，支持 AVIF、HEIC、JPEG-XL 和 实况照片 等超多新兴图像格式！A minimalist and lightning-fast image viewer that supports a wide range of emerging image…  
-  <sub>`C++` · ⭐1424</sub>  
+  <sub>`C++` · ⭐1425</sub>  
   > 备注：待补充
 - [Legender134/desktop-companion](https://github.com/Legender134/desktop-companion) — 桌面灵伴：支持多宠物切换、互动动作与自主陪伴的 Windows 桌面宠物  
   <sub>`Python` · ⭐7</sub>  
@@ -203,4 +203,4 @@
 
 ---
 
-<sub>共 52 个项目 · 最后更新：2026-12-07 19:45 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
+<sub>共 52 个项目 · 最后更新：2026-12-07 21:06 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
