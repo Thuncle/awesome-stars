@@ -6,10 +6,11 @@ GitHub 星标自定义分类生成器
 把 Thuncle 的全部星标按「自定义规则」归入唯一分类，生成 README.md。
 每个仓库只出现在一个分类里（不会像 topic 那样重复）。
 
-改分类只需动下面三块：
+改分类/备注只需动下面四块：
   1. CATEGORIES  分类清单（顺序 = 目录顺序）
   2. OVERRIDES   人工指定：仓库全名 -> 分类名（优先级最高，最准）
-  3. RULES       关键词规则：新星标按关键词自动归类
+  3. NOTES       备注：仓库全名 -> 备注文字（支持 Markdown）
+  4. RULES       关键词规则：新星标按关键词自动归类
 """
 
 import json
@@ -30,6 +31,7 @@ CATEGORIES = [
     "AI 技能与 MCP",
     "AI 模型与底层",
     "Android 应用",
+    "TV",
     "效率与知识管理",
     "内容创作与媒体",
     "命令行与系统工具",
@@ -83,9 +85,19 @@ OVERRIDES = {
     "maboloshi/github-chinese": "浏览器与界面增强",
 }
 
-# ============ 3. 关键词规则（按顺序匹配，先命中先归类）============
+# ============ 3. 备注（会显示在 README 对应项目下方，支持 Markdown）============
+# 格式："owner/name": "你的备注"
+NOTES = {
+    # "heartleo/zlib": "命令行搜书、下载并推送到 Kindle / 微信读书",
+}
+
+# ============ 4. 关键词规则（按顺序匹配，先命中先归类）============
 # 匹配范围：仓库名 + 描述 + topics + 语言（全部小写后做子串匹配）
 RULES = [
+    ("TV", [
+        "android-tv", "smart-tv", "tvos", "tv-box", "google-tv", "iptv",
+        "chromecast", "投屏", "电视盒子", "电视版", "智能电视", "tv版",
+    ]),
     ("Android 应用", [
         "android", "apk", "jetpack", "android-app", "无障碍", "accessibility",
         "xposed", "magisk", "lsposed", "安卓",
@@ -127,7 +139,7 @@ RULES = [
 HEADER = """# ⭐ Thuncle 的星标收藏
 
 按**用途**分类整理（不是按编程语言），每个项目只出现在一个分类下。
-由 GitHub Actions 每天自动同步，规则见 [`scripts/classify.py`](scripts/classify.py)。
+由 GitHub Actions 每天自动同步，分类与备注规则见 [`scripts/classify.py`](scripts/classify.py)。
 
 """
 
@@ -234,6 +246,9 @@ def build_readme(repos):
             if desc:
                 line += f" — {desc}"
             line += f"  \n  <sub>{meta}</sub>"
+            note = NOTES.get(r["full_name"])
+            if note:
+                line += f"  \n  > 📝 {one_line(note, 300)}"
             out.append(line)
         out.append("")
 
