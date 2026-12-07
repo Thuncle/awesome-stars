@@ -140,6 +140,7 @@ HEADER = """# ⭐ Thuncle 的星标收藏
 
 按**用途**分类整理（不是按编程语言），每个项目只出现在一个分类下。
 由 GitHub Actions 每天自动同步，分类与备注规则见 [`scripts/classify.py`](scripts/classify.py)。
+英文简介的项目默认留一个「待补充」备注位，在 `NOTES` 里填写内容即可替换。
 
 """
 
@@ -216,6 +217,11 @@ def one_line(text, limit=140):
     return text
 
 
+def is_english(text):
+    """简介不含中文字符视为纯英文"""
+    return bool(text) and not re.search(r"[\u4e00-\u9fff]", text)
+
+
 def build_readme(repos):
     buckets = {c: [] for c in CATEGORIES}
     for r in repos:
@@ -249,6 +255,9 @@ def build_readme(repos):
             note = NOTES.get(r["full_name"])
             if note:
                 line += f"  \n  > 📝 {one_line(note, 300)}"
+            elif is_english(desc):
+                # 英文简介的项目默认留备注位，方便自己填
+                line += "  \n  > 📝 待补充"
             out.append(line)
         out.append("")
 
