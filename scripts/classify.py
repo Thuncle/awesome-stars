@@ -95,7 +95,7 @@ NOTES = {
     "oil-oil/oil-delegate": "",
     "huanyingtianhe/agents-chat": "",
     "laoyudashu/voko": "",
-    "heygen-com/hyperframes": "",
+    "heygen-com/hyperframes": "写HTML，渲染MP4",
     "AstrBotDevs/AstrBot": "",
     "xpzouying/xiaohongshu-mcp": "",
     "HKUSTDial/Supervisor-Skills": "",
