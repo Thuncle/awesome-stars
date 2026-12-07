@@ -41,7 +41,7 @@
 ## AI 技能与 MCP
 
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM…  
-  <sub>`TypeScript` · ⭐96899</sub>  
+  <sub>`TypeScript` · ⭐96902</sub>  
   > 备注：待补充
 - [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) — AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alte…  
   <sub>`Python` · ⭐48053</sub>  
@@ -50,10 +50,10 @@
   <sub>`Go` · ⭐17512</sub>  
   > 备注：待补充
 - [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) — 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。  
-  <sub>`Python` · ⭐14394</sub>  
+  <sub>`Python` · ⭐14395</sub>  
   > 备注：待补充
 - [SXP-Simon/Panache](https://github.com/SXP-Simon/Panache) — 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Pa…  
-  <sub>`Rust` · ⭐995</sub>  
+  <sub>`Rust` · ⭐996</sub>  
   > 备注：待补充
 
 ## AI 模型与底层
@@ -62,7 +62,7 @@
   <sub>`JavaScript` · ⭐120576</sub>  
   > 备注：待补充
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &…  
-  <sub>`Assembly` · ⭐6498</sub>  
+  <sub>`Assembly` · ⭐6500</sub>  
   > 备注：待补充
 - [beixiaocai/cface](https://github.com/beixiaocai/cface) — 人脸视觉开源框架 人脸检测/人脸识别/活体检测/人脸属性  
   <sub>`Python` · ⭐68</sub>  
@@ -104,7 +104,7 @@
 ## 效率与知识管理
 
 - [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your lapt…  
-  <sub>`C#` · ⭐2388</sub>  
+  <sub>`C#` · ⭐2392</sub>  
   > 备注：待补充
 - [LastKnightCoder/editor](https://github.com/LastKnightCoder/editor) — Markdown 编辑器，尝试实现可见即可得  
   <sub>`TypeScript` · ⭐169</sub>  
@@ -128,7 +128,7 @@
 ## 内容创作与媒体
 
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视…  
-  <sub>`Python` · ⭐16893</sub>  
+  <sub>`Python` · ⭐16894</sub>  
   > 备注：待补充
 - [NEKOparapa/AiNiee](https://github.com/NEKOparapa/AiNiee) — 一款专注于 AI 多模态翻译的工具，一键自动翻译 RPG/SLG 游戏、Epub/TXT 小说、PDF/Word/MD 文档、Srt/Ass/Vtt 字幕，以及漫画图片、音频与视频等内容。  
   <sub>`Python` · ⭐6587</sub>  
@@ -140,19 +140,19 @@
   <sub>`C#` · ⭐1751</sub>  
   > 备注：待补充
 - [madrays/trackferry](https://github.com/madrays/trackferry) — 小爱点歌，飞牛曲库优先  
-  <sub>`Go` · ⭐226</sub>  
+  <sub>`Go` · ⭐227</sub>  
   > 备注：待补充
 
 ## 命令行与系统工具
 
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) — Hunt down social media accounts by username across social networks  
-  <sub>`Python` · ⭐121780</sub>  
+  <sub>`Python` · ⭐121782</sub>  
   > 备注：待补充
 - [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) — Run a virtual iPhone on an Apple Silicon Mac.  
   <sub>`Swift` · ⭐17303</sub>  
   > 备注：待补充
 - [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and show…  
-  <sub>`Python` · ⭐8283</sub>  
+  <sub>`Python` · ⭐8284</sub>  
   > 备注：待补充
 - [heartleo/zlib](https://github.com/heartleo/zlib) — A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.  
   <sub>`Go` · ⭐5348</sub>  
@@ -182,13 +182,13 @@
 ## 其他
 
 - [public-apis/public-apis](https://github.com/public-apis/public-apis) — A collective list of free APIs  
-  <sub>`Python` · ⭐503420</sub>  
+  <sub>`Python` · ⭐503419</sub>  
   > 备注：待补充
 - [julyx10/lap](https://github.com/julyx10/lap) — An offline-first photo manager for large local libraries  
   <sub>`Rust` · ⭐4692</sub>  
   > 备注：待补充
 - [Hypostasis-Cat/HypoMux](https://github.com/Hypostasis-Cat/HypoMux) — CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and m…  
-  <sub>`Go` · ⭐4295</sub>  
+  <sub>`Go` · ⭐4296</sub>  
   > 备注：待补充
 - [jark006/JarkViewer](https://github.com/jark006/JarkViewer) — 一款简约且飞快的看图软件，支持 AVIF、HEIC、JPEG-XL 和 实况照片 等超多新兴图像格式！A minimalist and lightning-fast image viewer that supports a wide range of emerging image…  
   <sub>`C++` · ⭐1424</sub>  
@@ -203,4 +203,4 @@
 
 ---
 
-<sub>共 52 个项目 · 最后更新：2026-12-07 19:37 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
+<sub>共 52 个项目 · 最后更新：2026-12-07 19:45 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
