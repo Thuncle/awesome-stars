@@ -7,29 +7,38 @@
 
 ## 目录
 
-- [Agent 与编排](#agent-与编排) · 8
-- [AI 技能与 MCP](#ai-技能与-mcp) · 8
+- [Agent 与编排](#agent-与编排) · 11
+- [AI 技能与 MCP](#ai-技能与-mcp) · 9
 - [AI 模型与底层](#ai-模型与底层) · 3
-- [Android 应用](#android-应用) · 13
-- [效率与知识管理](#效率与知识管理) · 7
+- [Android 应用](#android-应用) · 15
+- [效率与知识管理](#效率与知识管理) · 9
 - [内容创作与媒体](#内容创作与媒体) · 5
 - [命令行与系统工具](#命令行与系统工具) · 7
 - [浏览器与界面增强](#浏览器与界面增强) · 3
-- [其他](#其他) · 9
+- [其他](#其他) · 10
 
 ## Agent 与编排
 
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/  
-  <sub>`Python` · ⭐72011</sub>  
+  <sub>`Python` · ⭐72242</sub>  
   > 备注：让各种软件变成 AI Agent 可直接调用的命令行工具
+- [hypit-ai/hypit](https://github.com/hypit-ai/hypit) — Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one…  
+  <sub>`TypeScript` · ⭐32993</sub>  
+  > 备注：待补充
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — Game-Anything: Play Games. Learn Anything  
+  <sub>`JavaScript` · ⭐4821</sub>  
+  > 备注：待补充
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — An Agent Skill for making pixel art games and animations  
+  <sub>`JavaScript` · ⭐2274</sub>  
+  > 备注：待补充
 - [HKUDS/PhoneGo](https://github.com/HKUDS/PhoneGo) — PhoneGo: Personal AI Agent on Your Phone  
-  <sub>`Python` · ⭐1542</sub>  
+  <sub>`Python` · ⭐1544</sub>  
   > 备注：待补充
 - [swjybky/deepwrite](https://github.com/swjybky/deepwrite) — 深度专门用于写作的Harness智能体  
-  <sub>`TypeScript` · ⭐834</sub>  
+  <sub>`TypeScript` · ⭐842</sub>  
   > 备注：专注长文写作的 AI 智能体
 - [cloveric/tarobird](https://github.com/cloveric/tarobird) — Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and ot…  
-  <sub>`TypeScript` · ⭐509</sub>  
+  <sub>`TypeScript` · ⭐545</sub>  
   > 备注：自托管 AI 开发工作台，聊天窗口调度终端 Agent，手机可接任务
 - [oil-oil/oil-delegate](https://github.com/oil-oil/oil-delegate) — 一句话把任务交给合适的 Agent：统一调用 8 种 CLI Agent，支持静默扫描、默认选择与原会话续接。  
   <sub>`Python` · ⭐96</sub>  
@@ -47,26 +56,29 @@
 ## AI 技能与 MCP
 
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) — π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a sin…  
-  <sub>`Rust` · ⭐106570</sub>  
+  <sub>`Rust` · ⭐106674</sub>  
   > 备注：用普通 WiFi 信号感知空间、监测呼吸心跳和在室状态，无需摄像头
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM…  
-  <sub>`TypeScript` · ⭐97574</sub>  
+  <sub>`TypeScript` · ⭐98013</sub>  
   > 备注：写HTML，渲染MP4
 - [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) — AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alte…  
-  <sub>`Python` · ⭐48156</sub>  
+  <sub>`Python` · ⭐48212</sub>  
   > 备注：接入多种聊天平台和模型的 AI 机器人开发框架
 - [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) — MCP for xiaohongshu.com  
-  <sub>`Go` · ⭐17605</sub>  
+  <sub>`Go` · ⭐17632</sub>  
   > 备注：小红书的 MCP 接口，供 AI 助手操作
-- [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) — 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。  
-  <sub>`Python` · ⭐14502</sub>  
-  > 备注：把科研指导经验做成 AI 技能，辅助选题到投稿
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server  
-  <sub>`Rust` · ⭐14030</sub>  
+  <sub>`Rust` · ⭐16018</sub>  
   > 备注：待补充
+- [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) — 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。  
+  <sub>`Python` · ⭐14580</sub>  
+  > 备注：把科研指导经验做成 AI 技能，辅助选题到投稿
 - [SXP-Simon/Panache](https://github.com/SXP-Simon/Panache) — 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Pa…  
-  <sub>`Rust` · ⭐1024</sub>  
+  <sub>`Rust` · ⭐1037</sub>  
   > 备注：通过本地 MCP 生成手写风格页面并导出
+- [FANzR-arch/zhemepai](https://github.com/FANzR-arch/zhemepai) — 哲么拍 · AI 运镜词典：105 个运镜演示 + Seedance / 海螺提示词 + 简易导演台 | https://zhemepai.pages.dev  
+  <sub>`JavaScript` · ⭐21</sub>  
+  > 备注：待补充
 - [Sereneoned/wechat-readonly-mcp](https://github.com/Sereneoned/wechat-readonly-mcp)  
   <sub>`Python` · ⭐15</sub>  
   > 备注：待补充
@@ -74,49 +86,55 @@
 ## AI 模型与底层
 
 - [mrdoob/three.js](https://github.com/mrdoob/three.js) — JavaScript 3D Library.  
-  <sub>`JavaScript` · ⭐120701</sub>  
+  <sub>`JavaScript` · ⭐120776</sub>  
   > 备注：JavaScript 三维图形库
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &…  
-  <sub>`Assembly` · ⭐6748</sub>  
+  <sub>`Assembly` · ⭐6880</sub>  
   > 备注：纯汇编在裸机显卡上跑大模型的实验项目
 - [beixiaocai/cface](https://github.com/beixiaocai/cface) — 人脸视觉开源框架 人脸检测/人脸识别/活体检测/人脸属性  
-  <sub>`Python` · ⭐72</sub>  
+  <sub>`Python` · ⭐73</sub>  
   > 备注：人脸检测、识别、活体检测与属性分析框架
 
 ## Android 应用
 
 - [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) — 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包…  
-  <sub>`Kotlin` · ⭐29389</sub>  
+  <sub>`Kotlin` · ⭐29411</sub>  
   > 备注：待补充
 - [thtbee/nectarlink](https://github.com/thtbee/nectarlink) — Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.  
-  <sub>`Rust` · ⭐9132</sub>  
+  <sub>`Rust` · ⭐9233</sub>  
   > 备注：把安卓手机和电脑连成一体，本地加密、免账号
 - [kuafuai/andee](https://github.com/kuafuai/andee) — Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your dev…  
-  <sub>`Kotlin` · ⭐5284</sub>  
+  <sub>`Kotlin` · ⭐5285</sub>  
+  > 备注：待补充
+- [Cateners/tiny_container](https://github.com/Cateners/tiny_container) — Click-to-run debian 13 with desktop environment on android!  
+  <sub>`Kotlin` · ⭐4474</sub>  
   > 备注：待补充
 - [BryceWG/BiBi-Keyboard](https://github.com/BryceWG/BiBi-Keyboard) — 说点啥（BiBi Keyboard）:一个基于 Kotlin 的 Android 平台的 LLM 与 ASR 语音输入法键盘应用 An LLM ASR voice input method keyboard application for the Android platform…  
-  <sub>`Kotlin` · ⭐956</sub>  
+  <sub>`Kotlin` · ⭐957</sub>  
   > 备注：安卓上的语音输入法键盘，支持大模型与语音识别
 - [businiaoyo/paperfly-stage](https://github.com/businiaoyo/paperfly-stage) — 纸飞工作台 · PaperFly Stage｜把应用切到台前，在 Android 平板上实时换卡、分屏，或用 12 种布局同时操作最多四个应用。  
-  <sub>`Java` · ⭐297</sub>  
+  <sub>`Java` · ⭐328</sub>  
   > 备注：安卓平板多任务工作台，可同时操作多个应用
 - [WWRJ3321/IRIDIS](https://github.com/WWRJ3321/IRIDIS) — IRIDIS是个一站式安卓本地AI平台 让本地AI快人一步走进用户的手机里  
-  <sub>`Kotlin` · ⭐229</sub>  
+  <sub>`Kotlin` · ⭐232</sub>  
   > 备注：在安卓手机上本地运行 AI 的一站式平台
 - [dengxuezhao/TypeFree](https://github.com/dengxuezhao/TypeFree) — Android 原生「AI 语音 + librime 码表/拼音全键盘」双引擎输入法与全局悬浮胶囊 | Native Kotlin + Compose BYOK AI Voice & Rime Keyboard  
-  <sub>`Kotlin` · ⭐137</sub>  
+  <sub>`Kotlin` · ⭐140</sub>  
   > 备注：安卓 AI 语音加拼音双引擎输入法
 - [wuyhong715/rikkahub-agent-pure](https://github.com/wuyhong715/rikkahub-agent-pure) — RikkaHub Agent · Pure — an Android AI agent that survives long runs. Independent hardening pass on the rikkahub on-device agent: usage ledge…  
-  <sub>`Kotlin` · ⭐95</sub>  
+  <sub>`Kotlin` · ⭐97</sub>  
+  > 备注：待补充
+- [Sadami3066/Sora](https://github.com/Sadami3066/Sora) — 把 Agent 装进你所有的设备：跨设备 Personal Super Agent。手机、电脑、服务器连成一张网，一个记忆、一个入口、一群各司其职的 Bot。  
+  <sub>`Kotlin` · ⭐79</sub>  
   > 备注：待补充
 - [kalvsupu/disAD](https://github.com/kalvsupu/disAD) — 免 Root 本地广告拦截：VpnService 做 DNS 过滤，无障碍 + 打包在 APK 内的 PP-OCRv4 兜底跳过开屏广告。纯本地、不联网、不收集数据，支持 Android 8.0+（arm64）。  
-  <sub>`Kotlin` · ⭐69</sub>  
+  <sub>`Kotlin` · ⭐70</sub>  
   > 备注：免 Root 的安卓开屏广告拦截工具
 - [jeagsdg/android-ad-cleaner-mobile](https://github.com/jeagsdg/android-ad-cleaner-mobile) — 净屏 ClearScreen 是一款开源 Android 广告清理工具，支持自动跳过开屏广告、关闭大部分应用内广告弹窗和管理系统推广。无需 Root，提供完整版和纯离线版。  
   <sub>`Java` · ⭐24</sub>  
   > 备注：免 Root 的安卓广告清理工具，自动跳过开屏广告
 - [aixtin/nyral](https://github.com/aixtin/nyral) — An open-source personal AI agent that lives on your Android phone. On-device long-term memory, SSH remote ops, 25 built-in tools, a browser…  
-  <sub>`Kotlin` · ⭐13</sub>  
+  <sub>`Kotlin` · ⭐14</sub>  
   > 备注：跑在安卓手机上的个人 AI Agent，带长期记忆和自动浏览
 - [Perhaps-man/Her-Android](https://github.com/Perhaps-man/Her-Android) — Her — Android AI Agent 与手机端 AI 编程工作区｜移动 IDE、Linux 终端、APK 构建与虚拟手机  
   <sub>⭐6</sub>  
@@ -127,17 +145,23 @@
 
 ## 效率与知识管理
 
+- [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDF…  
+  <sub>`Python` · ⭐94105</sub>  
+  > 备注：待补充
 - [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your lapt…  
-  <sub>`C#` · ⭐2971</sub>  
+  <sub>`C#` · ⭐3197</sub>  
   > 备注：用笔记本自带网卡在 Windows 上收发 AirDrop
+- [yeshimei/bz](https://github.com/yeshimei/bz) — 日记、备忘，收藏，归物、读书观影、游戏、剪藏、番茄钟，复习、安全加密（密码本+保险库），ai知识库（知识盒+第二大脑），工具坞，还有一只桌宠猫  
+  <sub>`TypeScript` · ⭐261</sub>  
+  > 备注：待补充
 - [LastKnightCoder/editor](https://github.com/LastKnightCoder/editor) — Markdown 编辑器，尝试实现可见即可得  
-  <sub>`TypeScript` · ⭐183</sub>  
+  <sub>`TypeScript` · ⭐188</sub>  
   > 备注：所见即所得的 Markdown 编辑器
 - [kenanlian/obsidian-card-workspace](https://github.com/kenanlian/obsidian-card-workspace)  
   <sub>`TypeScript` · ⭐34</sub>  
   > 备注：Obsidian 卡片式工作区插件
 - [sjzy137/ClipLine](https://github.com/sjzy137/ClipLine) — Win10/11 clipboard, file snapshot, and sticky note tools with a thread theme: copied things hang on a line in the notch. 晾绳主题的 win10/11 剪贴板、…  
-  <sub>`JavaScript` · ⭐11</sub>  
+  <sub>`JavaScript` · ⭐12</sub>  
   > 备注：Windows 剪贴板、文件暂存与便签工具
 - [Eldonwyd/zhouyou-app](https://github.com/Eldonwyd/zhouyou-app) — 🗺️ 一站式跨平台旅游集成工具：从 AI 一键做攻略、找地图、无缝联动高德地图与小红书一键跳转，到点亮足迹地图与照片手账记录，全流程陪伴每次旅行  
   <sub>`TypeScript` · ⭐10</sub>  
@@ -152,82 +176,85 @@
 ## 内容创作与媒体
 
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视…  
-  <sub>`Python` · ⭐17240</sub>  
+  <sub>`Python` · ⭐17474</sub>  
   > 备注：逐镜头逆向视频并给出复刻方法的工具
 - [NEKOparapa/AiNiee](https://github.com/NEKOparapa/AiNiee) — 一款专注于 AI 多模态翻译的工具，一键自动翻译 RPG/SLG 游戏、Epub/TXT 小说、PDF/Word/MD 文档、Srt/Ass/Vtt 字幕，以及漫画图片、音频与视频等内容。  
-  <sub>`Python` · ⭐6596</sub>  
+  <sub>`Python` · ⭐6599</sub>  
   > 备注：AI 多模态翻译，支持游戏、文档、字幕、漫画、音视频
 - [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) — 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏  
-  <sub>`JavaScript` · ⭐2861</sub>  
+  <sub>`JavaScript` · ⭐2885</sub>  
   > 备注：自媒体多平台发布与数据监控中控
 - [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) — Open a video. Subtitles follow. Windows player with live dual-language subtitles.  
-  <sub>`C#` · ⭐1775</sub>  
+  <sub>`C#` · ⭐1784</sub>  
   > 备注：双字幕同步显示的 Windows 视频播放器
 - [madrays/trackferry](https://github.com/madrays/trackferry) — 小爱点歌，飞牛曲库优先  
-  <sub>`Go` · ⭐246</sub>  
+  <sub>`Go` · ⭐258</sub>  
   > 备注：小爱点歌，优先播放飞牛曲库
 
 ## 命令行与系统工具
 
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) — Hunt down social media accounts by username across social networks  
-  <sub>`Python` · ⭐122031</sub>  
+  <sub>`Python` · ⭐122177</sub>  
   > 备注：按用户名跨社交平台查账号的工具
 - [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) — Run a virtual iPhone on an Apple Silicon Mac.  
-  <sub>`Swift` · ⭐17332</sub>  
+  <sub>`Swift` · ⭐17355</sub>  
   > 备注：在苹果芯片 Mac 上运行虚拟 iPhone 的命令行工具
 - [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and show…  
-  <sub>`Python` · ⭐8349</sub>  
+  <sub>`Python` · ⭐8384</sub>  
   > 备注：从照片推断拍摄地点的 AI 技能，支持 Claude Code 等
 - [heartleo/zlib](https://github.com/heartleo/zlib) — A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.  
-  <sub>`Go` · ⭐5494</sub>  
+  <sub>`Go` · ⭐5601</sub>  
   > 备注：电子书下载，推送至微信读书
 - [jackwener/wx-cli-again](https://github.com/jackwener/wx-cli-again) — WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli  
-  <sub>`Rust` · ⭐1202</sub>  
+  <sub>`Rust` · ⭐1213</sub>  
   > 备注：本地查询、解密和导出微信数据的命令行工具
 - [beilunyang/openhongguo](https://github.com/beilunyang/openhongguo) — 红果短剧的非官方匿名 SDK，提供 Go、Node.js、Android、iOS、React Native 和 Flutter 版本，附命令行演示程序 ohg CLI  
-  <sub>`Go` · ⭐687</sub>  
+  <sub>`Go` · ⭐692</sub>  
   > 备注：红果短剧的非官方 SDK，支持多端和命令行
 - [sohzm/winedroid](https://github.com/sohzm/winedroid) — run android apps on web, linux, macOS and windows  
-  <sub>`Rust` · ⭐538</sub>  
+  <sub>`Rust` · ⭐545</sub>  
   > 备注：在网页、Linux、macOS、Windows 上运行安卓应用
 
 ## 浏览器与界面增强
 
 - [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) — GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)  
-  <sub>`JavaScript` · ⭐40249</sub>  
+  <sub>`JavaScript` · ⭐40314</sub>  
   > 备注：GitHub 界面汉化用户脚本
 - [itorr/nbnhhsh](https://github.com/itorr/nbnhhsh) — 😩「能不能好好说话？」 拼音首字母缩写翻译工具  
   <sub>`JavaScript` · ⭐6300</sub>  
   > 备注：把拼音首字母缩写翻译成人话的工具
 - [ziyuanhuishequ/release-downloader](https://github.com/ziyuanhuishequ/release-downloader) — 批量下载 GitHub Release 并自动归档：免安装 exe（Windows/macOS）+ 浏览器扩展（Chrome/Edge/Firefox）。扩展国内免魔法直连 GitHub，下载走 20 条加速线路池 + 多线程分片，实测可破50M/S  
-  <sub>`JavaScript` · ⭐346</sub>  
+  <sub>`JavaScript` · ⭐365</sub>  
   > 备注：批量下载归档 GitHub Release 的桌面工具和浏览器扩展
 
 ## 其他
 
 - [public-apis/public-apis](https://github.com/public-apis/public-apis) — A collective list of free APIs  
-  <sub>`Python` · ⭐503774</sub>  
+  <sub>`Python` · ⭐504014</sub>  
   > 备注：免费公开 API 的汇总清单
 - [julyx10/lap](https://github.com/julyx10/lap) — An offline-first photo manager for large local libraries  
-  <sub>`Rust` · ⭐4717</sub>  
+  <sub>`Rust` · ⭐4736</sub>  
   > 备注：离线优先的本地大图库照片管理器
 - [Hypostasis-Cat/HypoMux](https://github.com/Hypostasis-Cat/HypoMux) — CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and m…  
-  <sub>`Go` · ⭐4304</sub>  
+  <sub>`Go` · ⭐4312</sub>  
   > 备注：Windows 多网卡聚合与网络加速工具
 - [jark006/JarkViewer](https://github.com/jark006/JarkViewer) — 一款简约且飞快的看图软件，支持 AVIF、HEIC、JPEG-XL 和 实况照片 等超多新兴图像格式！A minimalist and lightning-fast image viewer that supports a wide range of emerging image…  
-  <sub>`C++` · ⭐1432</sub>  
+  <sub>`C++` · ⭐1438</sub>  
   > 备注：支持 AVIF、HEIC 等新格式的快速看图软件
+- [ATIpiu/PiuLink-Community](https://github.com/ATIpiu/PiuLink-Community) — PiuLink 远程桌面与游戏串流。自有独立组件按非商业许可公开，Moonlight 和 Sunshine 衍生组件采用 GPLv3。  
+  <sub>`Rust` · ⭐290</sub>  
+  > 备注：待补充
 - [Allen-Lofy/GeoSketch](https://github.com/Allen-Lofy/GeoSketch)  
-  <sub>`Swift` · ⭐31</sub>  
+  <sub>`Swift` · ⭐36</sub>  
+  > 备注：待补充
+- [higekibaka/cot-lang-bench](https://github.com/higekibaka/cot-lang-bench) — 181-run double-blind benchmark on Chinese vs English Chain-of-Thought (DeepSeek-V4.1-Flash & MiniMax-M4)  
+  <sub>`Python` · ⭐9</sub>  
   > 备注：待补充
 - [Legender134/desktop-companion](https://github.com/Legender134/desktop-companion) — 桌面灵伴：支持多宠物切换、互动动作与自主陪伴的 Windows 桌面宠物  
-  <sub>`Python` · ⭐8</sub>  
+  <sub>`Python` · ⭐9</sub>  
   > 备注：Windows 桌面宠物，可切换多只并互动
-- [higekibaka/cot-lang-bench](https://github.com/higekibaka/cot-lang-bench) — 181-run double-blind benchmark on Chinese vs English Chain-of-Thought (DeepSeek-V4.1-Flash & MiniMax-M4)  
-  <sub>`Python` · ⭐6</sub>  
-  > 备注：待补充
 - [YDusitMatter/S33D](https://github.com/YDusitMatter/S33D) — S33D — A local 3D CAD application for 3D printing and more, Alpha Preview  
-  <sub>`Rust` · ⭐4</sub>  
+  <sub>`Rust` · ⭐5</sub>  
   > 备注：本地运行的 3D CAD 软件，面向 3D 打印
 - [Thuncle/awesome-stars](https://github.com/Thuncle/awesome-stars)  
   <sub>`Python` · ⭐1</sub>  
@@ -236,4 +263,4 @@
 
 ---
 
-<sub>共 63 个项目 · 最后更新：2026-12-09 09:51 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
+<sub>共 72 个项目 · 最后更新：2026-12-10 10:18 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
