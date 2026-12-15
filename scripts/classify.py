@@ -366,8 +366,8 @@ RULES = [
 HEADER = """# ⭐ Thuncle 的星标收藏
 
 按**用途**分类整理（不是按编程语言），每个项目只出现在一个分类下。
-由 GitHub Actions 每天自动同步，分类与备注规则见 [`scripts/classify.py`](scripts/classify.py)。
-每个项目下方有「备注」和「平台」两行，分别由 `NOTES` 和 `PLATFORMS` 控制。
+由 GitHub Actions 每天自动同步，分类与功能规则见 [`scripts/classify.py`](scripts/classify.py)。
+每个项目下方有「功能」和「平台」两行，分别由 `NOTES` 和 `PLATFORMS` 控制。
 
 """
 
@@ -476,9 +476,9 @@ def build_readme(repos):
             line += f"  \n  <sub>{meta}</sub>"
             note = NOTES.get(r["full_name"])
             if note:
-                line += f"  \n  > 备注：{one_line(note, 300)}"
+                line += f"  \n  > 功能：{one_line(note, 300)}"
             else:
-                line += "  \n  > 备注：待补充"
+                line += "  \n  > 功能：待补充"
             plats = PLATFORMS.get(r["full_name"])
             if plats:
                 line += "  \n  > 平台：" + " / ".join(plats)
