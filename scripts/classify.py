@@ -218,7 +218,7 @@ NOTES = {
 
 # ============ 备注补充：可用平台 ============
 # 顺序：安卓 / iOS / Windows / Linux / Mac / 容器部署 / 网页在线 / 扩展
-#       + CLI工具 / 服务端自托管 / 硬件嵌入式
+#       + CLI工具 / 自己部署 / 硬件嵌入式
 PLATFORMS = {
     "aixtin/nyral": ['安卓'],
     "alesha-pro/llm.asm": ['Linux', 'CLI工具'],
@@ -248,7 +248,7 @@ PLATFORMS = {
     "HKUDS/PhoneGo": ['安卓', 'iOS'],
     "HKUSTDial/Supervisor-Skills": ['CLI工具'],
     "holynova/gushi_namer": ['网页在线'],
-    "huanyingtianhe/agents-chat": ['Windows', 'Linux', 'Mac', '网页在线', '服务端/自托管'],
+    "huanyingtianhe/agents-chat": ['Windows', 'Linux', 'Mac', '网页在线', '自己部署'],
     "huaotem-bot/GeZi-downloader": ['Windows'],
     "hypit-ai/hypit": ['网页在线', 'CLI工具'],
     "Hypostasis-Cat/HypoMux": ['Windows'],
@@ -265,14 +265,14 @@ PLATFORMS = {
     "kenanlian/obsidian-card-workspace": ['Windows', 'Linux', 'Mac', '扩展'],
     "kuafuai/andee": ['安卓', 'iOS', 'Mac'],
     "Lakr233/vphone-cli": ['Mac', 'CLI工具'],
-    "laoyudashu/voko": ['CLI工具', '服务端/自托管'],
+    "laoyudashu/voko": ['CLI工具', '自己部署'],
     "LastKnightCoder/editor": ['Windows', 'Linux', 'Mac'],
     "LastKnightCoder/tau": ['Windows', 'Linux', 'Mac'],
     "Legender134/desktop-companion": ['Windows'],
     "liebridunin1973/meshmuse": ['Windows', 'Linux', 'Mac', '扩展'],
     "m-bain/whisperX": ['Windows', 'Linux', 'Mac', 'CLI工具'],
     "maboloshi/github-chinese": ['扩展'],
-    "madrays/trackferry": ['Linux', '服务端/自托管'],
+    "madrays/trackferry": ['Linux', '自己部署'],
     "memstechtips/Winhance": ['Windows'],
     "mnemon-dev/mnemon": ['Windows', 'Linux', 'Mac', 'CLI工具'],
     "mrdoob/three.js": ['网页在线'],
@@ -281,7 +281,7 @@ PLATFORMS = {
     "oil-oil/oil-delegate": ['CLI工具'],
     "ok-oldking/ok-use": ['Windows'],
     "Oldcircle/geo-sleuth": ['CLI工具'],
-    "PaddlePaddle/PaddleOCR": ['Windows', 'Linux', 'Mac', 'CLI工具', '服务端/自托管'],
+    "PaddlePaddle/PaddleOCR": ['Windows', 'Linux', 'Mac', 'CLI工具', '自己部署'],
     "panzih/carton": ['安卓'],
     "Perhaps-man/Her-Android": ['安卓'],
     "Peteroooooooo/remote-control": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac'],
@@ -290,7 +290,7 @@ PLATFORMS = {
     "RikkaApps/Shizuku": ['安卓'],
     "ruvnet/RuView": ['Linux', 'CLI工具', '硬件/嵌入式'],
     "Sadami3066/Sora": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac'],
-    "Sereneoned/wechat-readonly-mcp": ['CLI工具', '服务端/自托管'],
+    "Sereneoned/wechat-readonly-mcp": ['CLI工具', '自己部署'],
     "setube/github-chinese": ['扩展'],
     "sherlock-project/sherlock": ['Windows', 'Linux', 'Mac', 'CLI工具'],
     "shinyobjectz/raea": ['Windows', 'Linux', 'Mac'],
@@ -315,7 +315,7 @@ PLATFORMS = {
     "WWRJ3321/IRIDIS": ['安卓'],
     "xikhar/pixelcore": ['CLI工具'],
     "xntj-ai/guiwei": ['Windows', 'Linux', 'Mac', 'CLI工具'],
-    "xpzouying/xiaohongshu-mcp": ['CLI工具', '服务端/自托管'],
+    "xpzouying/xiaohongshu-mcp": ['CLI工具', '自己部署'],
     "YDusitMatter/S33D": ['Windows', 'Linux', 'Mac'],
     "yeshimei/bz": ['Windows', 'Linux', 'Mac', '扩展'],
     "zheznanohana/nekodrop": ['Windows'],
