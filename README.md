@@ -12,7 +12,7 @@
 - [AI 技能与 MCP](#ai-技能与-mcp) · 10
 - [AI 模型与底层](#ai-模型与底层) · 4
 - [Android 应用](#android-应用) · 18
-- [跨系统运行](#跨系统运行) · 5
+- [虚拟机与模拟器](#虚拟机与模拟器) · 5
 - [Office 与 PDF](#office-与-pdf) · 4
 - [效率与知识管理](#效率与知识管理) · 8
 - [内容创作与媒体](#内容创作与媒体) · 6
@@ -23,11 +23,11 @@
 ## Agent 与编排
 
 - [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r…  
-  <sub>`TypeScript` · ⭐184802</sub>  
+  <sub>`TypeScript` · ⭐184809</sub>  
   > 功能：用自己的订阅账号运行一批 AI bot  
   > 平台：安卓 / iOS / Windows / Linux / Mac / CLI工具
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/  
-  <sub>`Python` · ⭐73738</sub>  
+  <sub>`Python` · ⭐73739</sub>  
   > 功能：让各种软件变成 AI Agent 可直接调用的命令行工具  
   > 平台：CLI工具
 - [trycua/cua](https://github.com/trycua/cua) — Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.  
@@ -90,22 +90,22 @@
   > 功能：把书籍文档转成可按需加载的 Agent Skills  
   > 平台：CLI工具
 - [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) — 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。  
-  <sub>`Python` · ⭐14901</sub>  
+  <sub>`Python` · ⭐14902</sub>  
   > 功能：把科研指导经验做成 AI 技能，辅助选题到投稿  
   > 平台：CLI工具
 - [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — An Agent Skill for making pixel art games and animations  
-  <sub>`JavaScript` · ⭐3017</sub>  
+  <sub>`JavaScript` · ⭐3018</sub>  
   > 功能：用于生成像素画游戏与动画的 Agent Skill  
   > 平台：CLI工具
 
 ## AI 技能与 MCP
 
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) — π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a sin…  
-  <sub>`Rust` · ⭐107437</sub>  
+  <sub>`Rust` · ⭐107438</sub>  
   > 功能：用普通 WiFi 信号感知空间、监测呼吸心跳和在室状态，无需摄像头  
   > 平台：Linux / CLI工具 / 硬件/嵌入式
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM…  
-  <sub>`TypeScript` · ⭐105795</sub>  
+  <sub>`TypeScript` · ⭐105798</sub>  
   > 功能：写HTML，渲染MP4  
   > 平台：Windows / Linux / Mac / 网页在线
 - [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) — AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alte…  
@@ -113,7 +113,7 @@
   > 功能：接入多种聊天平台和模型的 AI 机器人开发框架  
   > 平台：Windows / Linux / Mac / 容器部署 / 网页在线
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server  
-  <sub>`Rust` · ⭐27405</sub>  
+  <sub>`Rust` · ⭐27409</sub>  
   > 功能：1.2 MB 纯 Rust 3D 建模引擎，面向 AI Agent  
   > 平台：Windows / Linux / Mac / CLI工具
 - [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) — MCP for xiaohongshu.com  
@@ -152,7 +152,7 @@
   > 功能：WhisperX 语音识别，支持词级时间戳  
   > 平台：Windows / Linux / Mac / CLI工具
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &…  
-  <sub>`Assembly` · ⭐8430</sub>  
+  <sub>`Assembly` · ⭐8431</sub>  
   > 功能：纯汇编在裸机显卡上跑大模型的实验项目  
   > 平台：Linux / CLI工具
 - [beixiaocai/cface](https://github.com/beixiaocai/cface) — 人脸视觉开源框架 人脸检测/人脸识别/活体检测/人脸属性  
@@ -167,7 +167,7 @@
   > 功能：安卓短信转发器，按规则转发到钉钉等  
   > 平台：安卓
 - [thtbee/nectarlink](https://github.com/thtbee/nectarlink) — Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.  
-  <sub>`Rust` · ⭐9864</sub>  
+  <sub>`Rust` · ⭐9865</sub>  
   > 功能：把安卓手机和电脑连成一体，本地加密、免账号  
   > 平台：安卓 / Windows / Linux / Mac
 - [kuafuai/andee](https://github.com/kuafuai/andee) — Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your dev…  
@@ -175,7 +175,7 @@
   > 功能：在手机或 Mac 上像人一样操作任意 App 的 Agent  
   > 平台：安卓 / iOS / Mac
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) — Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the pho…  
-  <sub>`Go` · ⭐3460</sub>  
+  <sub>`Go` · ⭐3459</sub>  
   > 功能：让 AI 在用户监督下操作 iPhone / Android 手机  
   > 平台：安卓 / iOS / Windows / Linux / Mac
 - [BryceWG/BiBi-Keyboard](https://github.com/BryceWG/BiBi-Keyboard) — 说点啥（BiBi Keyboard）:一个基于 Kotlin 的 Android 平台的 LLM 与 ASR 语音输入法键盘应用 An LLM ASR voice input method keyboard application for the Android platform…  
@@ -235,14 +235,14 @@
   > 功能：本地优先的安卓记账 App，通知识别消费并提醒冷静付款  
   > 平台：安卓
 
-## 跨系统运行
+## 虚拟机与模拟器
 
 - [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) — Run a virtual iPhone on an Apple Silicon Mac.  
   <sub>`Swift` · ⭐17442</sub>  
   > 功能：在苹果芯片 Mac 上运行虚拟 iPhone 的命令行工具  
   > 平台：Mac / CLI工具
 - [tiann/iDroid](https://github.com/tiann/iDroid) — Open an app. You're in iOS.  
-  <sub>`C++` · ⭐13583</sub>  
+  <sub>`C++` · ⭐13587</sub>  
   > 功能：打开应用就像进入 iOS 环境  
   > 平台：安卓 / iOS
 - [Cateners/tiny_container](https://github.com/Cateners/tiny_container) — Click-to-run debian 13 with desktop environment on android!  
@@ -250,7 +250,7 @@
   > 功能：在安卓上点一下就运行 Debian 13 桌面环境  
   > 平台：安卓 / 容器部署
 - [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) — Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机  
-  <sub>`Go` · ⭐4437</sub>  
+  <sub>`Go` · ⭐4438</sub>  
   > 功能：在 Windows 上运行 GPU 加速的 macOS 虚拟机  
   > 平台：Windows
 - [sohzm/winedroid](https://github.com/sohzm/winedroid) — run android apps on web, linux, macOS and windows  
@@ -261,15 +261,15 @@
 ## Office 与 PDF
 
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) — #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere  
-  <sub>`TypeScript` · ⭐98924</sub>  
+  <sub>`TypeScript` · ⭐98925</sub>  
   > 功能：功能齐全的 PDF 处理应用，可自托管  
   > 平台：容器部署 / 网页在线
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDF…  
-  <sub>`Python` · ⭐94480</sub>  
+  <sub>`Python` · ⭐94481</sub>  
   > 功能：把 PDF / 图片文档转成结构化数据的 OCR 工具  
   > 平台：Windows / Linux / Mac / CLI工具 / 服务端/自托管
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) — OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free…  
-  <sub>`C#` · ⭐34058</sub>  
+  <sub>`C#` · ⭐34059</sub>  
   > 功能：为 AI 设计的 Office 套件命令行工具  
   > 平台：Windows / Linux / Mac / CLI工具
 - [whdite/bdOffice](https://github.com/whdite/bdOffice) — 大狗Office · BigDogOffice 是一款开源 AI 办公套件。在一个窗口编辑 Word、Excel、PPT、PDF、Markdown 和 HTML，让 AI 跨文件核对数据、撰写报告、制作可编辑的演示文稿。支持 Windows 桌面版和 Android 协同端。  
@@ -335,7 +335,7 @@
   > 功能：基于 Electron 的多平台直播自动录制软件  
   > 平台：Windows / Linux / Mac
 - [madrays/trackferry](https://github.com/madrays/trackferry) — 小爱点歌，飞牛曲库优先  
-  <sub>`Kotlin` · ⭐375</sub>  
+  <sub>`Kotlin` · ⭐376</sub>  
   > 功能：小爱点歌，优先播放飞牛曲库  
   > 平台：Linux / 服务端/自托管
 
@@ -350,7 +350,7 @@
   > 功能：Windows 系统优化与个性化工具  
   > 平台：Windows
 - [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and show…  
-  <sub>`Python` · ⭐8577</sub>  
+  <sub>`Python` · ⭐8578</sub>  
   > 功能：从照片推断拍摄地点的 AI 技能，支持 Claude Code 等  
   > 平台：CLI工具
 - [heartleo/zlib](https://github.com/heartleo/zlib) — A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.  
@@ -396,7 +396,7 @@
   > 功能：免费公开 API 的汇总清单  
   > 平台：网页在线
 - [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) — Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.  
-  <sub>`Kotlin` · ⭐36741</sub>  
+  <sub>`Kotlin` · ⭐36743</sub>  
   > 功能：让普通 App 直接调用 adb/root 系统 API  
   > 平台：安卓
 - [hellzerg/optimizer](https://github.com/hellzerg/optimizer) — The finest Windows Optimizer  
@@ -455,4 +455,4 @@
 
 ---
 
-<sub>共 99 个项目 · 最后更新：2026-12-15 20:18 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
+<sub>共 99 个项目 · 最后更新：2026-12-15 20:22 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
