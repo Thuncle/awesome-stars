@@ -80,6 +80,7 @@ OVERRIDES = {
     "hypit-ai/hypit": "内容创作与媒体",
     "shinyobjectz/raea": "内容创作与媒体",
     "FANzR-arch/zhemepai": "内容创作与媒体",
+    "mrdoob/three.js": "内容创作与媒体",
     # 命令行与系统工具
     "heartleo/zlib": "命令行与系统工具",
     "jackwener/wx-cli-again": "命令行与系统工具",
