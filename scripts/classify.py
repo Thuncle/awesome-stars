@@ -211,6 +211,112 @@ NOTES = {
     "zjqiangwudi/jiyi": "熟人小圈子用的自托管徒步轨迹与照片手记 App",
 }
 
+# ============ 备注补充：可用平台 ============
+# 顺序：安卓 / iOS / Windows / Linux / Mac / 容器部署 / 网页在线 / 扩展
+#       + 命令行终端 / 服务端自托管 / 硬件嵌入式
+PLATFORMS = {
+    "aixtin/nyral": ['安卓'],
+    "alesha-pro/llm.asm": ['Linux', '命令行/终端'],
+    "Allen-Lofy/GeoSketch": ['iOS', 'Mac'],
+    "AstrBotDevs/AstrBot": ['Windows', 'Linux', 'Mac', '容器部署', '网页在线'],
+    "ATIpiu/PiuLink-Community": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac'],
+    "beilunyang/openhongguo": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac', '命令行/终端'],
+    "beixiaocai/cface": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "BryceWG/BiBi-Keyboard": ['安卓'],
+    "businiaoyo/paperfly-stage": ['安卓'],
+    "Cateners/tiny_container": ['安卓', '容器部署'],
+    "cloveric/tarobird": ['安卓', 'iOS', 'Windows', 'Mac', '容器部署'],
+    "CzzzzzzJ/mdldm-maitian": ['网页在线', '扩展'],
+    "dengxuezhao/TypeFree": ['安卓'],
+    "DIYgod/pinky": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac'],
+    "dlsandy/Transub-Player": ['Windows'],
+    "Eldonwyd/zhouyou-app": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac', '网页在线'],
+    "FANzR-arch/zhemepai": ['网页在线'],
+    "gjczx123/zhihua": ['安卓'],
+    "h42sr92nk8-cmyk/mnemo-design-vault-site": ['Windows', '网页在线'],
+    "heartleo/zlib": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "hellzerg/optimizer": ['Windows'],
+    "heygen-com/hyperframes": ['Windows', 'Linux', 'Mac', '网页在线'],
+    "higekibaka/cot-lang-bench": ['Linux', '命令行/终端'],
+    "HKUDS/CLI-Anything": ['命令行/终端'],
+    "HKUDS/Game-Anything": ['网页在线'],
+    "HKUDS/PhoneGo": ['安卓', 'iOS'],
+    "HKUSTDial/Supervisor-Skills": ['命令行/终端'],
+    "holynova/gushi_namer": ['网页在线'],
+    "huanyingtianhe/agents-chat": ['Windows', 'Linux', 'Mac', '网页在线', '服务端/自托管'],
+    "huaotem-bot/GeZi-downloader": ['Windows'],
+    "hypit-ai/hypit": ['网页在线', '命令行/终端'],
+    "Hypostasis-Cat/HypoMux": ['Windows'],
+    "iOfficeAI/OfficeCLI": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "itorr/nbnhhsh": ['扩展'],
+    "jackwener/OpenCLI": ['Windows', 'Linux', 'Mac', '扩展', '命令行/终端'],
+    "jackwener/wx-cli-again": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "jark006/JarkViewer": ['Windows', 'Linux', 'Mac'],
+    "jeagsdg/android-ad-cleaner-mobile": ['安卓'],
+    "julyx10/lap": ['Windows', 'Linux', 'Mac'],
+    "JuneYaooo/rea-video": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "jzhoucdt/DailyOS": ['Windows', 'Linux', 'Mac', '容器部署', '网页在线'],
+    "kalvsupu/disAD": ['安卓'],
+    "kenanlian/obsidian-card-workspace": ['Windows', 'Linux', 'Mac', '扩展'],
+    "kuafuai/andee": ['安卓', 'iOS', 'Mac'],
+    "Lakr233/vphone-cli": ['Mac', '命令行/终端'],
+    "laoyudashu/voko": ['命令行/终端', '服务端/自托管'],
+    "LastKnightCoder/editor": ['Windows', 'Linux', 'Mac'],
+    "LastKnightCoder/tau": ['Windows', 'Linux', 'Mac'],
+    "Legender134/desktop-companion": ['Windows'],
+    "liebridunin1973/meshmuse": ['Windows', 'Linux', 'Mac', '扩展'],
+    "m-bain/whisperX": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "maboloshi/github-chinese": ['扩展'],
+    "madrays/trackferry": ['Linux', '服务端/自托管'],
+    "memstechtips/Winhance": ['Windows'],
+    "mnemon-dev/mnemon": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "mrdoob/three.js": ['网页在线'],
+    "NEKOparapa/AiNiee": ['Windows', 'Linux', 'Mac'],
+    "Nwflower/Reims-Go": ['Windows'],
+    "oil-oil/oil-delegate": ['命令行/终端'],
+    "ok-oldking/ok-use": ['Windows'],
+    "Oldcircle/geo-sleuth": ['命令行/终端'],
+    "PaddlePaddle/PaddleOCR": ['Windows', 'Linux', 'Mac', '命令行/终端', '服务端/自托管'],
+    "panzih/carton": ['安卓'],
+    "Perhaps-man/Her-Android": ['安卓'],
+    "Peteroooooooo/remote-control": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac'],
+    "pppscn/SmsForwarder": ['安卓'],
+    "public-apis/public-apis": ['网页在线'],
+    "RikkaApps/Shizuku": ['安卓'],
+    "ruvnet/RuView": ['Linux', '命令行/终端', '硬件/嵌入式'],
+    "Sadami3066/Sora": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac'],
+    "Sereneoned/wechat-readonly-mcp": ['命令行/终端', '服务端/自托管'],
+    "setube/github-chinese": ['扩展'],
+    "sherlock-project/sherlock": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "shinyobjectz/raea": ['Windows', 'Linux', 'Mac'],
+    "sjzy137/ClipLine": ['Windows'],
+    "sohzm/winedroid": ['Windows', 'Linux', 'Mac', '网页在线'],
+    "stablyai/orca": ['安卓', 'iOS', 'Windows', 'Linux', 'Mac', '命令行/终端'],
+    "Stirling-Tools/Stirling-PDF": ['容器部署', '网页在线'],
+    "suandqf/qingfeng-link": ['安卓', 'Windows', 'Linux', 'Mac', '命令行/终端'],
+    "swjybky/deepwrite": ['命令行/终端'],
+    "SXP-Simon/Panache": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "tangshimin/MuJing": ['Windows', 'Linux', 'Mac'],
+    "thtbee/nectarlink": ['安卓', 'Windows', 'Linux', 'Mac'],
+    "Thuncle/awesome-stars": ['网页在线'],
+    "tiann/iDroid": ['安卓', 'iOS'],
+    "trycua/cua": ['Windows', 'Linux', 'Mac', '容器部署'],
+    "virgiliojr94/book-to-skill": ['命令行/终端'],
+    "whdite/bdOffice": ['安卓', 'Windows'],
+    "WhiteMinds/LiveAutoRecord": ['Windows', 'Linux', 'Mac'],
+    "wrong-nebula/sculta": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "wshobson/agents": ['扩展', '命令行/终端'],
+    "wuyhong715/rikkahub-agent-pure": ['安卓'],
+    "WWRJ3321/IRIDIS": ['安卓'],
+    "xikhar/pixelcore": ['命令行/终端'],
+    "xntj-ai/guiwei": ['Windows', 'Linux', 'Mac', '命令行/终端'],
+    "xpzouying/xiaohongshu-mcp": ['命令行/终端', '服务端/自托管'],
+    "YDusitMatter/S33D": ['Windows', 'Linux', 'Mac'],
+    "yeshimei/bz": ['Windows', 'Linux', 'Mac', '扩展'],
+    "zheznanohana/nekodrop": ['Windows'],
+    "ziyuanhuishequ/release-downloader": ['Windows', 'Linux', 'Mac', '扩展'],
+    "zjqiangwudi/jiyi": ['安卓', 'iOS'],
+}
 # ============ 4. 关键词规则（按顺序匹配，先命中先归类）============
 # 匹配范围：仓库名 + 描述 + topics + 语言（全部小写后做子串匹配）
 # 注：Office 与 PDF / Skill 两类靠 OVERRIDES 精确指定，不放宽泛关键词，避免误伤
@@ -261,7 +367,7 @@ HEADER = """# ⭐ Thuncle 的星标收藏
 
 按**用途**分类整理（不是按编程语言），每个项目只出现在一个分类下。
 由 GitHub Actions 每天自动同步，分类与备注规则见 [`scripts/classify.py`](scripts/classify.py)。
-每个项目下方都有「备注」位，在 `NOTES` 里填写内容即可替换。
+每个项目下方有「备注」和「平台」两行，分别由 `NOTES` 和 `PLATFORMS` 控制。
 
 """
 
@@ -373,6 +479,9 @@ def build_readme(repos):
                 line += f"  \n  > 备注：{one_line(note, 300)}"
             else:
                 line += "  \n  > 备注：待补充"
+            plats = PLATFORMS.get(r["full_name"])
+            if plats:
+                line += "  \n  > 平台：" + " / ".join(plats)
             out.append(line)
         out.append("")
 
