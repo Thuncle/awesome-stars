@@ -27,6 +27,7 @@ SRC_FILE = os.environ.get("STAR_SOURCE_FILE")  # 本地测试用：直接读 JSO
 
 # ============ 1. 分类清单（顺序即目录顺序）============
 CATEGORIES = [
+    "内容创作与媒体",
     "Agent 与编排",
     "Skill",
     "AI 技能与 MCP",
@@ -36,7 +37,6 @@ CATEGORIES = [
     "TV",
     "Office 与 PDF",
     "效率与知识管理",
-    "内容创作与媒体",
     "命令行与系统工具",
     "浏览器与界面增强",
     "其他",
@@ -76,6 +76,10 @@ OVERRIDES = {
     "CzzzzzzJ/mdldm-maitian": "内容创作与媒体",
     "dlsandy/Transub-Player": "内容创作与媒体",
     "madrays/trackferry": "内容创作与媒体",
+    "heygen-com/hyperframes": "内容创作与媒体",
+    "hypit-ai/hypit": "内容创作与媒体",
+    "shinyobjectz/raea": "内容创作与媒体",
+    "FANzR-arch/zhemepai": "内容创作与媒体",
     # 命令行与系统工具
     "heartleo/zlib": "命令行与系统工具",
     "jackwener/wx-cli-again": "命令行与系统工具",
@@ -100,11 +104,8 @@ OVERRIDES = {
     "xikhar/pixelcore": "Skill",
     "wshobson/agents": "Skill",
     # 防止宽泛关键词误伤，钉回原分类
-    "heygen-com/hyperframes": "AI 技能与 MCP",
     "JuneYaooo/rea-video": "内容创作与媒体",
-    "shinyobjectz/raea": "AI 技能与 MCP",
-    "hypit-ai/hypit": "Agent 与编排",
-    "m-bain/whisperX": "AI 模型与底层",
+    "m-bain/whisperX": "内容创作与媒体",
     "NEKOparapa/AiNiee": "内容创作与媒体",
     "kuafuai/andee": "Android 应用",
 }
