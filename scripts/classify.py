@@ -32,6 +32,7 @@ CATEGORIES = [
     "AI 技能与 MCP",
     "AI 模型与底层",
     "Android 应用",
+    "跨系统运行",
     "TV",
     "Office 与 PDF",
     "效率与知识管理",
@@ -80,8 +81,12 @@ OVERRIDES = {
     "jackwener/wx-cli-again": "命令行与系统工具",
     "beilunyang/openhongguo": "命令行与系统工具",
     "Oldcircle/geo-sleuth": "命令行与系统工具",
-    "sohzm/winedroid": "命令行与系统工具",
-    "Lakr233/vphone-cli": "命令行与系统工具",
+    # 跨系统运行
+    "tiann/iDroid": "跨系统运行",
+    "Cateners/tiny_container": "跨系统运行",
+    "Lakr233/vphone-cli": "跨系统运行",
+    "Nwflower/Reims-Go": "跨系统运行",
+    "sohzm/winedroid": "跨系统运行",
     # 浏览器与界面增强
     "maboloshi/github-chinese": "浏览器与界面增强",
     # Office 与 PDF
