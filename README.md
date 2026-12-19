@@ -10,9 +10,9 @@
 - [内容创作与媒体](#内容创作与媒体) · 16
 - [Android 应用](#android-应用) · 18
 - [自部署](#自部署) · 6
-- [Agent 与编排](#agent-与编排) · 12
+- [Agent 与编排](#agent-与编排) · 13
 - [Skill](#skill) · 3
-- [AI 技能与 MCP](#ai-技能与-mcp) · 6
+- [AI 技能与 MCP](#ai-技能与-mcp) · 5
 - [AI 模型与底层](#ai-模型与底层) · 3
 - [虚拟机与模拟器](#虚拟机与模拟器) · 5
 - [Office 与 PDF](#office-与-pdf) · 5
@@ -40,7 +40,7 @@
   > 功能：WhisperX 语音识别，支持词级时间戳  
   > 平台：Windows / Linux / Mac / CLI工具
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视…  
-  <sub>`Python` · ⭐20300</sub>  
+  <sub>`Python` · ⭐20301</sub>  
   > 功能：逐镜头逆向视频并给出复刻方法的工具  
   > 平台：Windows / Linux / Mac / CLI工具
 - [NEKOparapa/AiNiee](https://github.com/NEKOparapa/AiNiee) — 一款专注于 AI 多模态翻译的工具，一键自动翻译 RPG/SLG 游戏、Epub/TXT 小说、PDF/Word/MD 文档、Srt/Ass/Vtt 字幕，以及漫画图片、音频与视频等内容。  
@@ -205,7 +205,7 @@
   > 功能：开源 computer-use 驱动与跨系统沙箱  
   > 平台：Windows / Linux / Mac / 容器部署
 - [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — Game-Anything: Play Games. Learn Anything  
-  <sub>`JavaScript` · ⭐8469</sub>  
+  <sub>`JavaScript` · ⭐8470</sub>  
   > 功能：用 Agent 玩游戏、边玩边学  
   > 平台：网页在线
 - [HKUDS/PhoneGo](https://github.com/HKUDS/PhoneGo) — PhoneGo: Personal AI Agent on Your Phone  
@@ -217,9 +217,13 @@
   > 功能：专注长文写作的 AI 智能体  
   > 平台：Windows / Linux / Mac / CLI工具
 - [cloveric/tarobird](https://github.com/cloveric/tarobird) — Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and ot…  
-  <sub>`TypeScript` · ⭐774</sub>  
+  <sub>`TypeScript` · ⭐775</sub>  
   > 功能：自托管 AI 开发工作台，聊天窗口调度终端 Agent，手机可接任务  
   > 平台：安卓 / iOS / Windows / Linux / Mac / 容器部署
+- [godot-fun/gai](https://github.com/godot-fun/gai) — An AI coding agent built in Godot.  
+  <sub>`GDScript` · ⭐254</sub>  
+  > 功能：用 Godot 游戏引擎做的 AI 编程 Agent，界面由 GPU 绘制，可读代码改代码  
+  > 平台：Windows / Linux / Mac / CLI工具
 - [oil-oil/oil-delegate](https://github.com/oil-oil/oil-delegate) — 一句话把任务交给合适的 Agent：统一调用 8 种 CLI Agent，支持静默扫描、默认选择与原会话续接。  
   <sub>`Python` · ⭐96</sub>  
   > 功能：把任务自动分派给合适的命令行 AI Agent  
@@ -274,9 +278,6 @@
   <sub>`Rust` · ⭐1133</sub>  
   > 功能：通过本地 MCP 生成手写风格页面并导出  
   > 平台：Windows / Linux / Mac / CLI工具
-- [godot-fun/gai](https://github.com/godot-fun/gai) — An AI coding agent built in Godot.  
-  <sub>`GDScript` · ⭐254</sub>  
-  > 功能：待补充
 - [Sereneoned/wechat-readonly-mcp](https://github.com/Sereneoned/wechat-readonly-mcp)  
   <sub>`Python` · ⭐49</sub>  
   > 功能：微信只读数据的 MCP 接口  
@@ -304,7 +305,7 @@
   > 功能：在苹果芯片 Mac 上运行虚拟 iPhone 的命令行工具  
   > 平台：Mac / CLI工具
 - [tiann/iDroid](https://github.com/tiann/iDroid) — Open an app. You're in iOS.  
-  <sub>`C++` · ⭐16687</sub>  
+  <sub>`C++` · ⭐16690</sub>  
   > 功能：打开应用就像进入 iOS 环境  
   > 平台：安卓 / iOS
 - [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) — Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机  
@@ -354,7 +355,7 @@
   > 功能：离线优先的本地大图库照片管理器  
   > 平台：Windows / Linux / Mac
 - [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) — One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线…  
-  <sub>`Rust` · ⭐4334</sub>  
+  <sub>`Rust` · ⭐4335</sub>  
   > 功能：用笔记本自带网卡在 Windows 上收发 AirDrop  
   > 平台：Windows
 - [holynova/gushi_namer](https://github.com/holynova/gushi_namer) — Chinese baby name generator from classical poems and ancient texts  
@@ -378,7 +379,7 @@
   > 功能：本地优先的个人知识工作台：Markdown、白板、数据库与 AI  
   > 平台：Windows / Linux / Mac
 - [henjicc/say-it](https://github.com/henjicc/say-it) — 开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen a…  
-  <sub>`Rust` · ⭐232</sub>  
+  <sub>`Rust` · ⭐234</sub>  
   > 功能：开源 AI 语音工具：离线听写润色、悬浮球、选区改写、字幕校对  
   > 平台：Windows / Mac
 - [Huo0077/mathcanvas](https://github.com/Huo0077/mathcanvas) — AI 原生多端交互工作台：2D/3D 几何 · 大学高数 · 数字电路 EDA · 财务 14 图 · CAD 四视图 | AI-native 2D/3D Geometry, Calculus, Digital Logic, Financial Charting & CAD Wo…  
@@ -480,7 +481,7 @@
   > 功能：把拼音首字母缩写翻译成人话的工具  
   > 平台：扩展
 - [setube/github-chinese](https://github.com/setube/github-chinese) — 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari）  
-  <sub>`TypeScript` · ⭐2831</sub>  
+  <sub>`TypeScript` · ⭐2832</sub>  
   > 功能：GitHub 界面繁简中文翻译浏览器扩展  
   > 平台：扩展
 
@@ -510,4 +511,4 @@
 
 ---
 
-<sub>共 112 个项目 · 最后更新：2026-12-19 20:09 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
+<sub>共 112 个项目 · 最后更新：2026-12-19 20:11 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
