@@ -69,6 +69,7 @@ OVERRIDES = {
     "kuafuai/andee": "Android 应用",
     "yz8023/Hassle-Kam-AI": "Android 应用",
     # Agent 与编排
+    "godot-fun/gai": "Agent 与编排",
     "AstrBotDevs/AstrBot": "Agent 与编排",
     "cloveric/tarobird": "Agent 与编排",
     "huanyingtianhe/agents-chat": "Agent 与编排",
@@ -174,6 +175,7 @@ NOTES = {
     "famao-learning/textbook-animation-skill": "把好书金句做成唯美短视频的课本动画技能，含 Three.js 模板与素材",
     "FANzR-arch/zhemepai": "哲么拍：AI 运镜词典，105 个运镜演示与提示词",
     "gjczx123/zhihua": "本地优先的安卓记账 App，通知识别消费并提醒冷静付款",
+    "godot-fun/gai": "用 Godot 游戏引擎做的 AI 编程 Agent，界面由 GPU 绘制，可读代码改代码",
     "h42sr92nk8-cmyk/mnemo-design-vault-site": "Mnemo Design Vault 演示站与 Agent 快速上手",
     "heartleo/zlib": "电子书下载，推送至微信读书",
     "hellzerg/optimizer": "Windows 系统优化工具",
@@ -327,6 +329,7 @@ PLATFORMS = {
     "dlsandy/Transub-Player": ["Windows"],
     "famao-learning/textbook-animation-skill": ["网页在线"],
     "gjczx123/zhihua": ["安卓"],
+    "godot-fun/gai": ["Windows", "Linux", "Mac", "CLI工具"],
     "h42sr92nk8-cmyk/mnemo-design-vault-site": ["Windows", "网页在线"],
     "heartleo/zlib": ["Windows", "Linux", "Mac", "CLI工具", "自己部署"],
     "hellzerg/optimizer": ["Windows"],
