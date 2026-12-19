@@ -28,12 +28,12 @@ SRC_FILE = os.environ.get("STAR_SOURCE_FILE")  # 本地测试用：直接读 JSO
 # ============ 1. 分类清单（顺序即目录顺序）============
 CATEGORIES = [
     "内容创作与媒体",
+    "Android 应用",
     "自部署",
     "Agent 与编排",
     "Skill",
     "AI 技能与 MCP",
     "AI 模型与底层",
-    "Android 应用",
     "虚拟机与模拟器",
     "TV",
     "Office 与 PDF",
@@ -49,15 +49,25 @@ OVERRIDES = {
     # 自部署：档案（ai-personal-profile）中有实际部署/安装运行记录的项目
     # 证据：L-09/L-11 TrackFerry(NAS Docker)、L-21 mnemon(D 盘+web)、L-12 zlib、
     #       L-16 pinky、projects/index.md qfinder-cli(CLI-Anything)、
-    #       recent-work-2026-12 AWEB 1.36.60、shizuku-wireless-tools.md、index.md IRIDIS
+    #       recent-work-2026-12 AWEB 1.36.60
     "madrays/trackferry": "自部署",
     "mnemon-dev/mnemon": "自部署",
     "awebai/aweb": "自部署",
     "heartleo/zlib": "自部署",
     "DIYgod/pinky": "自部署",
     "HKUDS/CLI-Anything": "自部署",
-    "RikkaApps/Shizuku": "自部署",
-    "WWRJ3321/IRIDIS": "自部署",
+    # Android 应用
+    "RikkaApps/Shizuku": "Android 应用",
+    "WWRJ3321/IRIDIS": "Android 应用",
+    "suandqf/qingfeng-link": "Android 应用",
+    "businiaoyo/paperfly-stage": "Android 应用",
+    "jeagsdg/android-ad-cleaner-mobile": "Android 应用",
+    "kalvsupu/disAD": "Android 应用",
+    "gjczx123/zhihua": "Android 应用",
+    "BryceWG/BiBi-Keyboard": "Android 应用",
+    "dengxuezhao/TypeFree": "Android 应用",
+    "kuafuai/andee": "Android 应用",
+    "yz8023/Hassle-Kam-AI": "Android 应用",
     # Agent 与编排
     "AstrBotDevs/AstrBot": "Agent 与编排",
     "cloveric/tarobird": "Agent 与编排",
@@ -70,15 +80,10 @@ OVERRIDES = {
     "Sereneoned/wechat-readonly-mcp": "AI 技能与 MCP",
     "xpzouying/xiaohongshu-mcp": "AI 技能与 MCP",
     "SXP-Simon/Panache": "AI 技能与 MCP",
-    # Android 应用
-    "businiaoyo/paperfly-stage": "Android 应用",
-    "jeagsdg/android-ad-cleaner-mobile": "Android 应用",
-    "kalvsupu/disAD": "Android 应用",
-    "gjczx123/zhihua": "Android 应用",
-    "BryceWG/BiBi-Keyboard": "Android 应用",
-    "dengxuezhao/TypeFree": "Android 应用",
-    "kuafuai/andee": "Android 应用",
-    "yz8023/Hassle-Kam-AI": "Android 应用",
+    # AI 模型与底层
+    "alesha-pro/llm.asm": "AI 模型与底层",
+    "beixiaocai/cface": "AI 模型与底层",
+    "higekibaka/cot-lang-bench": "AI 模型与底层",
     # 效率与知识管理
     "jzhoucdt/DailyOS": "效率与知识管理",
     "zjqiangwudi/jiyi": "效率与知识管理",
@@ -90,6 +95,10 @@ OVERRIDES = {
     "huilygyc/PathNote": "效率与知识管理",
     "Huo0077/mathcanvas": "效率与知识管理",
     "dlsandy/Transub-Player": "效率与知识管理",
+    "tangshimin/MuJing": "效率与知识管理",
+    "holynova/gushi_namer": "效率与知识管理",
+    "julyx10/lap": "效率与知识管理",
+    "jark006/JarkViewer": "效率与知识管理",
     # 内容创作与媒体
     "TTDiang2/TT_AutoManga": "内容创作与媒体",
     "CzzzzzzJ/mdldm-maitian": "内容创作与媒体",
@@ -104,6 +113,8 @@ OVERRIDES = {
     "famao-learning/textbook-animation-skill": "内容创作与媒体",
     "Jannchie/cartographer": "内容创作与媒体",
     "yuuranku/planet-simulation": "内容创作与媒体",
+    "xikhar/pixelcore": "内容创作与媒体",
+    "Allen-Lofy/GeoSketch": "内容创作与媒体",
     # 命令行与系统工具
     "xntj-ai/guiwei": "命令行与系统工具",
     "Peteroooooooo/remote-control": "命令行与系统工具",
@@ -112,6 +123,9 @@ OVERRIDES = {
     "Oldcircle/geo-sleuth": "命令行与系统工具",
     "Kami958/WhoShitsonMyC": "命令行与系统工具",
     "zsh-cn/ghx": "命令行与系统工具",
+    "hellzerg/optimizer": "命令行与系统工具",
+    "Hypostasis-Cat/HypoMux": "命令行与系统工具",
+    "ok-oldking/ok-use": "命令行与系统工具",
     # 虚拟机与模拟器
     "tiann/iDroid": "虚拟机与模拟器",
     "Cateners/tiny_container": "虚拟机与模拟器",
@@ -129,11 +143,7 @@ OVERRIDES = {
     # Skill
     "HKUSTDial/Supervisor-Skills": "Skill",
     "virgiliojr94/book-to-skill": "Skill",
-    "xikhar/pixelcore": "Skill",
     "wshobson/agents": "Skill",
-    # AI 模型与底层
-    "alesha-pro/llm.asm": "AI 模型与底层",
-    "beixiaocai/cface": "AI 模型与底层",
     # 其他
     "benilla-dev/benilla": "其他",
     "Martze96/iNilla": "其他",
@@ -386,21 +396,23 @@ PLATFORMS = {
 # 注：Office 与 PDF / Skill / 自部署 三类靠 OVERRIDES 精确指定，不放宽泛关键词，避免误伤
 # 「自部署」只放档案里有实际部署记录的项目，不按“能否自托管”自动归类
 RULES = [
-    ("TV", [
-        "android-tv", "smart-tv", "tvos", "tv-box", "google-tv", "iptv",
-        "chromecast", "投屏", "电视盒子", "电视版", "智能电视", "tv版",
+    ("内容创作与媒体", [
+        "自媒体", "抖音", "小红书", "bilibili", "youtube", "字幕", "subtitle",
+        "播放器", "video-player", "剪辑", "视频号", "音乐", "music", "点歌",
+        "comic", "manga", "漫画", "storyboard", "podcast", "直播录制",
+        "ai-art", "image-generation", "text-to-image", "voice-clone", "配音",
     ]),
     ("Android 应用", [
         "android", "apk", "jetpack", "android-app", "无障碍", "accessibility",
         "xposed", "magisk", "lsposed", "安卓",
     ]),
+    ("TV", [
+        "android-tv", "smart-tv", "tvos", "tv-box", "google-tv", "iptv",
+        "chromecast", "投屏", "电视盒子", "电视版", "智能电视", "tv版",
+    ]),
     ("浏览器与界面增强", [
         "userscript", "油猴", "tampermonkey", "violentmonkey", "greasyfork",
         "chrome-extension", "browser-extension", "汉化", "浏览器插件",
-    ]),
-    ("内容创作与媒体", [
-        "自媒体", "抖音", "小红书", "bilibili", "youtube", "字幕", "subtitle",
-        "播放器", "video-player", "剪辑", "视频号", "音乐", "music", "点歌",
     ]),
     ("效率与知识管理", [
         "笔记", "note-taking", "obsidian", "notion", "markdown", "日程", "calendar",
