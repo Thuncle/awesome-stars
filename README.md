@@ -19,48 +19,48 @@
 - [效率与知识管理](#效率与知识管理) · 16
 - [命令行与系统工具](#命令行与系统工具) · 13
 - [浏览器与界面增强](#浏览器与界面增强) · 4
-- [其他](#其他) · 5
+- [其他](#其他) · 6
 
 ## 内容创作与媒体
 
 - [mrdoob/three.js](https://github.com/mrdoob/three.js) — JavaScript 3D Library.  
-  <sub>`JavaScript` · ⭐121670</sub>  
+  <sub>`JavaScript` · ⭐121724</sub>  
   > 功能：JavaScript 三维图形库  
   > 平台：网页在线
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM…  
-  <sub>`TypeScript` · ⭐110360</sub>  
+  <sub>`TypeScript` · ⭐110603</sub>  
   > 功能：写HTML，渲染MP4  
   > 平台：Windows / Linux / Mac / 网页在线
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit) — Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one…  
-  <sub>`TypeScript` · ⭐33132</sub>  
+  <sub>`TypeScript` · ⭐33171</sub>  
   > 功能：用 AI Agent 复刻爆款视频  
   > 平台：网页在线 / CLI工具
 - [m-bain/whisperX](https://github.com/m-bain/whisperX) — WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization)  
-  <sub>`Python` · ⭐26939</sub>  
+  <sub>`Python` · ⭐26963</sub>  
   > 功能：WhisperX 语音识别，支持词级时间戳  
   > 平台：Windows / Linux / Mac / CLI工具
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视…  
-  <sub>`Python` · ⭐20301</sub>  
+  <sub>`Python` · ⭐20417</sub>  
   > 功能：逐镜头逆向视频并给出复刻方法的工具  
   > 平台：Windows / Linux / Mac / CLI工具
 - [NEKOparapa/AiNiee](https://github.com/NEKOparapa/AiNiee) — 一款专注于 AI 多模态翻译的工具，一键自动翻译 RPG/SLG 游戏、Epub/TXT 小说、PDF/Word/MD 文档、Srt/Ass/Vtt 字幕，以及漫画图片、音频与视频等内容。  
-  <sub>`Python` · ⭐6643</sub>  
+  <sub>`Python` · ⭐6644</sub>  
   > 功能：AI 多模态翻译，支持游戏、文档、字幕、漫画、音视频  
   > 平台：Windows / Linux / Mac
 - [shinyobjectz/raea](https://github.com/shinyobjectz/raea) — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU.…  
-  <sub>`TypeScript` · ⭐6426</sub>  
+  <sub>`TypeScript` · ⭐6443</sub>  
   > 功能：Render Anything Engine：让 AI 生成视频、动画等  
   > 平台：Windows / Linux / Mac
 - [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — An Agent Skill for making pixel art games and animations  
-  <sub>`JavaScript` · ⭐3245</sub>  
+  <sub>`JavaScript` · ⭐3273</sub>  
   > 功能：用于生成像素画游戏与动画的 Agent Skill  
   > 平台：Windows / Linux / Mac / CLI工具
 - [CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) — 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏  
-  <sub>`C` · ⭐3221</sub>  
+  <sub>`C` · ⭐3230</sub>  
   > 功能：自媒体多平台发布与数据监控中控  
   > 平台：网页在线 / 扩展
 - [WhiteMinds/LiveAutoRecord](https://github.com/WhiteMinds/LiveAutoRecord) — 基于 Electron 的多平台直播自动录制软件  
-  <sub>`TypeScript` · ⭐1021</sub>  
+  <sub>`TypeScript` · ⭐1022</sub>  
   > 功能：基于 Electron 的多平台直播自动录制软件  
   > 平台：Windows / Linux / Mac
 - [TTDiang2/TT_AutoManga](https://github.com/TTDiang2/TT_AutoManga) — From one idea to finished comic pages: storyboard → AI art → page layout → vertical CJK lettering → PDF/ZIP. Drive it from the web UI, or ha…  
@@ -72,7 +72,7 @@
   > 功能：离线架空世界生成器，推演地形、气候与文明历史  
   > 平台：Windows / 安卓 / Linux / Mac
 - [Allen-Lofy/GeoSketch](https://github.com/Allen-Lofy/GeoSketch) — 交流QQ群号：972442239  
-  <sub>`Swift` · ⭐64</sub>  
+  <sub>`Swift` · ⭐65</sub>  
   > 功能：Swift 编写的地图地理速写工具  
   > 平台：iOS / Mac
 - [Jannchie/cartographer](https://github.com/Jannchie/cartographer) — Preferred Map Generator  
@@ -80,7 +80,7 @@
   > 功能：从一颗种子生成完整虚构世界地图，含地形气候与城镇街道规划  
   > 平台：网页在线
 - [famao-learning/textbook-animation-skill](https://github.com/famao-learning/textbook-animation-skill) — 课本动画skill｜书 · 意象 · 金句：好书分享唯美短视频，含 Three.js 模板、素材与制作流程。  
-  <sub>`JavaScript` · ⭐36</sub>  
+  <sub>`JavaScript` · ⭐37</sub>  
   > 功能：把好书金句做成唯美短视频的课本动画技能，含 Three.js 模板与素材  
   > 平台：网页在线
 - [FANzR-arch/zhemepai](https://github.com/FANzR-arch/zhemepai) — 哲么拍 · AI 运镜词典：105 个运镜演示 + Seedance / 海螺提示词 + 简易导演台 | https://zhemepai.pages.dev  
@@ -91,15 +91,15 @@
 ## Android 应用
 
 - [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) — Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.  
-  <sub>`Kotlin` · ⭐37176</sub>  
+  <sub>`Kotlin` · ⭐37241</sub>  
   > 功能：让普通 App 直接调用 adb/root 系统 API  
   > 平台：安卓 / 自己部署
 - [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) — 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包…  
-  <sub>`Kotlin` · ⭐29682</sub>  
+  <sub>`Kotlin` · ⭐29690</sub>  
   > 功能：安卓短信转发器，按规则转发到钉钉等  
   > 平台：安卓
 - [thtbee/nectarlink](https://github.com/thtbee/nectarlink) — Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.  
-  <sub>`Rust` · ⭐10240</sub>  
+  <sub>`Rust` · ⭐10297</sub>  
   > 功能：把安卓手机和电脑连成一体，本地加密、免账号  
   > 平台：安卓 / Windows / Linux / Mac
 - [kuafuai/andee](https://github.com/kuafuai/andee) — Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your dev…  
@@ -107,15 +107,15 @@
   > 功能：在手机或 Mac 上像人一样操作任意 App 的 Agent  
   > 平台：安卓 / iOS / Mac
 - [BryceWG/BiBi-Keyboard](https://github.com/BryceWG/BiBi-Keyboard) — 说点啥（BiBi Keyboard）:一个基于 Kotlin 的 Android 平台的 LLM 与 ASR 语音输入法键盘应用 An LLM ASR voice input method keyboard application for the Android platform…  
-  <sub>`Kotlin` · ⭐976</sub>  
+  <sub>`Kotlin` · ⭐978</sub>  
   > 功能：安卓上的语音输入法键盘，支持大模型与语音识别  
   > 平台：安卓
 - [ATIpiu/PiuLink-Community](https://github.com/ATIpiu/PiuLink-Community) — PiuLink 跨平台纯 Rust 远程桌面与游戏串流，支持 Windows、macOS、iOS、Android 与 Linux。  
-  <sub>`Rust` · ⭐463</sub>  
+  <sub>`Rust` · ⭐464</sub>  
   > 功能：纯 Rust 跨平台远程桌面与游戏串流  
   > 平台：安卓 / iOS / Windows / Linux / Mac
 - [businiaoyo/paperfly-stage](https://github.com/businiaoyo/paperfly-stage) — 纸飞工作台 · PaperFly Stage｜把应用切到台前，在 Android 平板上实时换卡、分屏，或用 12 种布局同时操作最多四个应用。  
-  <sub>`Java` · ⭐458</sub>  
+  <sub>`Java` · ⭐462</sub>  
   > 功能：安卓平板多任务工作台，可同时操作多个应用  
   > 平台：安卓
 - [WWRJ3321/IRIDIS](https://github.com/WWRJ3321/IRIDIS) — IRIDIS是个一站式安卓本地AI平台 让本地AI快人一步走进用户的手机里  
@@ -135,7 +135,7 @@
   > 功能：免 Root 的安卓开屏广告拦截工具  
   > 平台：安卓
 - [yz8023/Hassle-Kam-AI](https://github.com/yz8023/Hassle-Kam-AI) — Hassle Kam AI 简体中文汉化版 — 哈苏 XPAN (65:24) & X2D II (4:3) 摄影应用（支持多帧超分 / LUNA 夜景 / ColorOS 原生 AI） 原仓库: https://github.com/swatker/Hassle-Kam-AI  
-  <sub>`Kotlin` · ⭐45</sub>  
+  <sub>`Kotlin` · ⭐48</sub>  
   > 功能：哈苏 XPAN 与 X2D II 摄影应用的简体中文汉化版  
   > 平台：安卓
 - [jeagsdg/android-ad-cleaner-mobile](https://github.com/jeagsdg/android-ad-cleaner-mobile) — 净屏 ClearScreen 是一款开源 Android 广告清理工具，支持自动跳过开屏广告、关闭大部分应用内广告弹窗和管理系统推广。无需 Root，提供完整版和纯离线版。  
@@ -166,23 +166,23 @@
 ## 自部署
 
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/  
-  <sub>`Python` · ⭐74701</sub>  
+  <sub>`Python` · ⭐74791</sub>  
   > 功能：让各种软件变成 AI Agent 可直接调用的命令行工具  
   > 平台：Windows / Linux / Mac / CLI工具 / 自己部署
 - [heartleo/zlib](https://github.com/heartleo/zlib) — A command-line tool for Z-Library. Search, download, send to Kindle and WeRead, and integrate with AI agents.  
-  <sub>`Go` · ⭐6539</sub>  
+  <sub>`Go` · ⭐6574</sub>  
   > 功能：电子书下载，推送至微信读书  
   > 平台：Windows / Linux / Mac / CLI工具 / 自己部署
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) — Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the pho…  
-  <sub>`Go` · ⭐3539</sub>  
+  <sub>`Go` · ⭐3546</sub>  
   > 功能：让 AI 在用户监督下操作 iPhone / Android 手机  
   > 平台：安卓 / iOS / Windows / Linux / Mac / 自己部署
 - [mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon) — LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Cl…  
-  <sub>`Go` · ⭐796</sub>  
+  <sub>`Go` · ⭐798</sub>  
   > 功能：由大模型监督的 AI Agent 图结构长期记忆  
   > 平台：Windows / Linux / Mac / CLI工具 / 自己部署
 - [madrays/trackferry](https://github.com/madrays/trackferry) — 小爱点歌，飞牛曲库优先  
-  <sub>`Kotlin` · ⭐467</sub>  
+  <sub>`Kotlin` · ⭐469</sub>  
   > 功能：小爱点歌，优先播放飞牛曲库  
   > 平台：Linux / NAS / 自己部署
 - [awebai/aweb](https://github.com/awebai/aweb) — Communication for AI agents: stable identity, durable mail and chat, and wake-up events across sessions, runtimes, machines, and organizatio…  
@@ -193,23 +193,23 @@
 ## Agent 与编排
 
 - [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r…  
-  <sub>`TypeScript` · ⭐195620</sub>  
+  <sub>`TypeScript` · ⭐196762</sub>  
   > 功能：用自己的订阅账号运行一批 AI bot  
   > 平台：安卓 / iOS / Windows / Linux / Mac / CLI工具
 - [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) — AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨  
-  <sub>`Python` · ⭐48587</sub>  
+  <sub>`Python` · ⭐48598</sub>  
   > 功能：接入多种聊天平台和模型的 AI 机器人开发框架  
   > 平台：Windows / Linux / Mac / 容器部署 / 网页在线
 - [trycua/cua](https://github.com/trycua/cua) — Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.  
-  <sub>`Rust` · ⭐36389</sub>  
+  <sub>`Rust` · ⭐36435</sub>  
   > 功能：开源 computer-use 驱动与跨系统沙箱  
   > 平台：Windows / Linux / Mac / 容器部署
 - [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — Game-Anything: Play Games. Learn Anything  
-  <sub>`JavaScript` · ⭐8470</sub>  
+  <sub>`JavaScript` · ⭐8556</sub>  
   > 功能：用 Agent 玩游戏、边玩边学  
   > 平台：网页在线
 - [HKUDS/PhoneGo](https://github.com/HKUDS/PhoneGo) — PhoneGo: Personal AI Agent on Your Phone  
-  <sub>`Python` · ⭐1548</sub>  
+  <sub>`Python` · ⭐1547</sub>  
   > 功能：手机上的个人 AI Agent  
   > 平台：安卓 / iOS
 - [swjybky/deepwrite](https://github.com/swjybky/deepwrite) — 深度专门用于写作的Harness智能体  
@@ -217,11 +217,11 @@
   > 功能：专注长文写作的 AI 智能体  
   > 平台：Windows / Linux / Mac / CLI工具
 - [cloveric/tarobird](https://github.com/cloveric/tarobird) — Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and ot…  
-  <sub>`TypeScript` · ⭐775</sub>  
+  <sub>`TypeScript` · ⭐781</sub>  
   > 功能：自托管 AI 开发工作台，聊天窗口调度终端 Agent，手机可接任务  
   > 平台：安卓 / iOS / Windows / Linux / Mac / 容器部署
 - [godot-fun/gai](https://github.com/godot-fun/gai) — An AI coding agent built in Godot.  
-  <sub>`GDScript` · ⭐254</sub>  
+  <sub>`GDScript` · ⭐256</sub>  
   > 功能：用 Godot 游戏引擎做的 AI 编程 Agent，界面由 GPU 绘制，可读代码改代码  
   > 平台：Windows / Linux / Mac / CLI工具
 - [oil-oil/oil-delegate](https://github.com/oil-oil/oil-delegate) — 一句话把任务交给合适的 Agent：统一调用 8 种 CLI Agent，支持静默扫描、默认选择与原会话续接。  
@@ -248,45 +248,45 @@
 ## Skill
 
 - [wshobson/agents](https://github.com/wshobson/agents) — Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in…  
-  <sub>`Python` · ⭐43943</sub>  
+  <sub>`Python` · ⭐43960</sub>  
   > 功能：Claude Code / Codex 的插件、Agent 与技能集  
   > 平台：扩展 / CLI工具
 - [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.  
-  <sub>`Python` · ⭐40578</sub>  
+  <sub>`Python` · ⭐40595</sub>  
   > 功能：把书籍文档转成可按需加载的 Agent Skills  
   > 平台：Windows / Linux / Mac / CLI工具
 - [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) — 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。  
-  <sub>`Python` · ⭐15176</sub>  
+  <sub>`Python` · ⭐15205</sub>  
   > 功能：把科研指导经验做成 AI 技能，辅助选题到投稿  
   > 平台：Windows / Linux / Mac / CLI工具
 
 ## AI 技能与 MCP
 
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) — π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a sin…  
-  <sub>`Rust` · ⭐107763</sub>  
+  <sub>`Rust` · ⭐107811</sub>  
   > 功能：用普通 WiFi 信号感知空间、监测呼吸心跳和在室状态，无需摄像头  
   > 平台：Linux / CLI工具 / 硬件/嵌入式
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server  
-  <sub>`Rust` · ⭐32719</sub>  
+  <sub>`Rust` · ⭐33194</sub>  
   > 功能：1.2 MB 纯 Rust 3D 建模引擎，面向 AI Agent  
   > 平台：Windows / Linux / Mac / CLI工具
 - [xpzouying/xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) — MCP for xiaohongshu.com  
-  <sub>`Go` · ⭐17799</sub>  
+  <sub>`Go` · ⭐17802</sub>  
   > 功能：小红书的 MCP 接口，供 AI 助手操作  
   > 平台：Windows / Linux / Mac / CLI工具 / 容器部署
 - [SXP-Simon/Panache](https://github.com/SXP-Simon/Panache) — 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Pa…  
-  <sub>`Rust` · ⭐1133</sub>  
+  <sub>`Rust` · ⭐1135</sub>  
   > 功能：通过本地 MCP 生成手写风格页面并导出  
   > 平台：Windows / Linux / Mac / CLI工具
 - [Sereneoned/wechat-readonly-mcp](https://github.com/Sereneoned/wechat-readonly-mcp)  
-  <sub>`Python` · ⭐49</sub>  
+  <sub>`Python` · ⭐54</sub>  
   > 功能：微信只读数据的 MCP 接口  
   > 平台：Windows / Linux / Mac / CLI工具
 
 ## AI 模型与底层
 
 - [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &…  
-  <sub>`Assembly` · ⭐8949</sub>  
+  <sub>`Assembly` · ⭐9028</sub>  
   > 功能：纯汇编在裸机显卡上跑大模型的实验项目  
   > 平台：Linux / CLI工具
 - [beixiaocai/cface](https://github.com/beixiaocai/cface) — 人脸视觉开源框架 人脸检测/人脸识别/活体检测/人脸属性  
@@ -301,15 +301,15 @@
 ## 虚拟机与模拟器
 
 - [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) — Run a virtual iPhone on an Apple Silicon Mac.  
-  <sub>`Swift` · ⭐17509</sub>  
+  <sub>`Swift` · ⭐17515</sub>  
   > 功能：在苹果芯片 Mac 上运行虚拟 iPhone 的命令行工具  
   > 平台：Mac / CLI工具
 - [tiann/iDroid](https://github.com/tiann/iDroid) — Open an app. You're in iOS.  
-  <sub>`C++` · ⭐16690</sub>  
+  <sub>`C++` · ⭐17081</sub>  
   > 功能：打开应用就像进入 iOS 环境  
   > 平台：安卓 / iOS
 - [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) — Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机  
-  <sub>`Go` · ⭐4789</sub>  
+  <sub>`Go` · ⭐4868</sub>  
   > 功能：在 Windows 上运行 GPU 加速的 macOS 虚拟机  
   > 平台：Windows
 - [Cateners/tiny_container](https://github.com/Cateners/tiny_container) — Click-to-run debian 13 with desktop environment on android!  
@@ -317,22 +317,22 @@
   > 功能：在安卓上点一下就运行 Debian 13 桌面环境  
   > 平台：安卓 / 容器部署
 - [sohzm/winedroid](https://github.com/sohzm/winedroid) — run android apps on web, linux, macOS and windows  
-  <sub>`Rust` · ⭐577</sub>  
+  <sub>`Rust` · ⭐578</sub>  
   > 功能：在网页、Linux、macOS、Windows 上运行安卓应用  
   > 平台：Windows / Linux / Mac / 网页在线
 
 ## Office 与 PDF
 
 - [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) — #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere  
-  <sub>`TypeScript` · ⭐99201</sub>  
+  <sub>`TypeScript` · ⭐99235</sub>  
   > 功能：功能齐全的 PDF 处理应用，可自托管  
   > 平台：容器部署 / 网页在线
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDF…  
-  <sub>`Python` · ⭐94686</sub>  
+  <sub>`Python` · ⭐94701</sub>  
   > 功能：把 PDF / 图片文档转成结构化数据的 OCR 工具  
   > 平台：Windows / Linux / Mac / CLI工具
 - [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) — OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free…  
-  <sub>`C#` · ⭐34156</sub>  
+  <sub>`C#` · ⭐34161</sub>  
   > 功能：为 AI 设计的 Office 套件命令行工具  
   > 平台：Windows / Linux / Mac / CLI工具
 - [RQLuo/MixTeX-Latex-OCR](https://github.com/RQLuo/MixTeX-Latex-OCR) — MixTeX multimodal LaTeX, ZhEn, and, Table OCR. It performs efficient CPU-based inference in a local offline on Windows.  
@@ -340,7 +340,7 @@
   > 功能：多模态 LaTeX、中英文与表格 OCR，CPU 本地离线推理  
   > 平台：Windows
 - [whdite/bdOffice](https://github.com/whdite/bdOffice) — 大狗Office · BigDogOffice 是一款开源 AI 办公套件。在一个窗口编辑 Word、Excel、PPT、PDF、Markdown 和 HTML，让 AI 跨文件核对数据、撰写报告、制作可编辑的演示文稿。支持 Windows 桌面版和 Android 协同端。  
-  <sub>`TypeScript` · ⭐245</sub>  
+  <sub>`TypeScript` · ⭐247</sub>  
   > 功能：大狗 Office：开源 AI 办公套件，一个窗口编辑 Word/Excel/PPT/PDF  
   > 平台：安卓 / Windows
 
@@ -351,11 +351,11 @@
   > 功能：通过影视真实语境学英语单词的 App  
   > 平台：Windows / Linux / Mac
 - [julyx10/lap](https://github.com/julyx10/lap) — An offline-first photo manager for large local libraries  
-  <sub>`Rust` · ⭐4830</sub>  
+  <sub>`Rust` · ⭐4839</sub>  
   > 功能：离线优先的本地大图库照片管理器  
   > 平台：Windows / Linux / Mac
 - [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) — One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线…  
-  <sub>`Rust` · ⭐4335</sub>  
+  <sub>`Rust` · ⭐4362</sub>  
   > 功能：用笔记本自带网卡在 Windows 上收发 AirDrop  
   > 平台：Windows
 - [holynova/gushi_namer](https://github.com/holynova/gushi_namer) — Chinese baby name generator from classical poems and ancient texts  
@@ -363,25 +363,25 @@
   > 功能：从古诗词中取中文名的起名工具  
   > 平台：网页在线
 - [dlsandy/Transub-Player](https://github.com/dlsandy/Transub-Player) — Transub Player : Not just understand it — make it look better. Live subtitle translation that keeps up, plus scene tone & LUT.  
-  <sub>`C#` · ⭐1943</sub>  
+  <sub>`C#` · ⭐1949</sub>  
   > 功能：双字幕同步显示的 Windows 视频播放器  
   > 平台：Windows
 - [jark006/JarkViewer](https://github.com/jark006/JarkViewer) — 一款简约且飞快的看图软件，支持 AVIF、HEIC、JPEG-XL 和 实况照片 等超多新兴图像格式！A minimalist and lightning-fast image viewer that supports a wide range of emerging image…  
-  <sub>`C++` · ⭐1490</sub>  
+  <sub>`C++` · ⭐1492</sub>  
   > 功能：支持 AVIF、HEIC 等新格式的快速看图软件  
   > 平台：Windows / Linux / Mac
+- [henjicc/say-it](https://github.com/henjicc/say-it) — 开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen a…  
+  <sub>`Rust` · ⭐364</sub>  
+  > 功能：开源 AI 语音工具：离线听写润色、悬浮球、选区改写、字幕校对  
+  > 平台：Windows / Mac
 - [yeshimei/bz](https://github.com/yeshimei/bz) — 日记、备忘，收藏，归物、读书观影、游戏、剪藏、番茄钟，复习、安全加密（密码本+保险库），ai知识库（知识盒+第二大脑），工具坞，还有一只桌宠猫  
-  <sub>`TypeScript` · ⭐275</sub>  
+  <sub>`TypeScript` · ⭐276</sub>  
   > 功能：日记、备忘、收藏、番茄钟、AI 知识库等一体的个人工具  
   > 平台：Windows / Linux / Mac / 扩展
 - [LastKnightCoder/tau](https://github.com/LastKnightCoder/tau) — 本地优先的个人知识工作台：所见即所得 Markdown、白板、数据库、知识地图与 AI | Local-first personal knowledge workspace with WYSIWYG Markdown, whiteboard, database, knowledg…  
   <sub>`TypeScript` · ⭐242</sub>  
   > 功能：本地优先的个人知识工作台：Markdown、白板、数据库与 AI  
   > 平台：Windows / Linux / Mac
-- [henjicc/say-it](https://github.com/henjicc/say-it) — 开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen a…  
-  <sub>`Rust` · ⭐234</sub>  
-  > 功能：开源 AI 语音工具：离线听写润色、悬浮球、选区改写、字幕校对  
-  > 平台：Windows / Mac
 - [Huo0077/mathcanvas](https://github.com/Huo0077/mathcanvas) — AI 原生多端交互工作台：2D/3D 几何 · 大学高数 · 数字电路 EDA · 财务 14 图 · CAD 四视图 | AI-native 2D/3D Geometry, Calculus, Digital Logic, Financial Charting & CAD Wo…  
   <sub>`TypeScript` · ⭐36</sub>  
   > 功能：AI 原生多端工作台：2D/3D 几何、高数、数字电路 EDA、财务图表与 CAD  
@@ -394,7 +394,7 @@
   <sub>`Python` · ⭐14</sub>  
   > 功能：Windows 文件路径原位括号备注助手，路径保持纯英文不变  
   > 平台：Windows
-- [jzhoucdt/DailyOS](https://github.com/jzhoucdt/DailyOS) — Self-hosted, AI-native calendar, tasks, habits & focus hub with 38 MCP tools. 开源自托管、原生支持 AI (MCP) 的全平台日程、待办、习惯与专注工作台。  
+- [jzhoucdt/DailyOS](https://github.com/jzhoucdt/DailyOS) — Self-hosted, AI-native calendar, tasks, habits & focus hub with 42 MCP tools. 开源自托管、原生支持 AI (MCP) 的全平台日程、待办、习惯与专注工作台。  
   <sub>`TypeScript` · ⭐14</sub>  
   > 功能：自托管的日程、待办、习惯与专注工作台，支持 MCP  
   > 平台：Windows / Linux / Mac / 容器部署 / 网页在线
@@ -414,47 +414,47 @@
 ## 命令行与系统工具
 
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) — Hunt down social media accounts by username across social networks  
-  <sub>`Python` · ⭐123440</sub>  
+  <sub>`Python` · ⭐123521</sub>  
   > 功能：按用户名跨社交平台查账号的工具  
   > 平台：Windows / Linux / Mac / CLI工具
 - [hellzerg/optimizer](https://github.com/hellzerg/optimizer) — The finest Windows Optimizer  
-  <sub>`C#` · ⭐18845</sub>  
+  <sub>`C#` · ⭐18869</sub>  
   > 功能：Windows 系统优化工具  
   > 平台：Windows
 - [memstechtips/Winhance](https://github.com/memstechtips/Winhance) — Application designed to optimize, customize and enhance your Windows experience.  
-  <sub>`C#` · ⭐15821</sub>  
+  <sub>`C#` · ⭐15836</sub>  
   > 功能：Windows 系统优化与个性化工具  
   > 平台：Windows
 - [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and show…  
-  <sub>`Python` · ⭐8735</sub>  
+  <sub>`Python` · ⭐8750</sub>  
   > 功能：从照片推断拍摄地点的 AI 技能，支持 Claude Code 等  
   > 平台：Windows / Linux / Mac / CLI工具
 - [huaotem-bot/GeZi-downloader](https://github.com/huaotem-bot/GeZi-downloader) — 鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。  
-  <sub>`C#` · ⭐6039</sub>  
+  <sub>`C#` · ⭐6073</sub>  
   > 功能：鸽子下载：Windows 四网盘下载器，免转存直链  
   > 平台：Windows
 - [Hypostasis-Cat/HypoMux](https://github.com/Hypostasis-Cat/HypoMux) — CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and m…  
-  <sub>`Go` · ⭐4369</sub>  
+  <sub>`Go` · ⭐4376</sub>  
   > 功能：Windows 多网卡聚合与网络加速工具  
   > 平台：Windows
 - [Kami958/WhoShitsonMyC](https://github.com/Kami958/WhoShitsonMyC) — 磁盘空间变化对比轻量工具 | A lightweight disk space change comparison tool.  
-  <sub>`Python` · ⭐1638</sub>  
+  <sub>`Python` · ⭐1643</sub>  
   > 功能：磁盘空间变化对比轻量工具  
   > 平台：Windows
 - [jackwener/wx-cli-again](https://github.com/jackwener/wx-cli-again) — WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli  
-  <sub>`Rust` · ⭐1279</sub>  
+  <sub>`Rust` · ⭐1283</sub>  
   > 功能：本地查询、解密和导出微信数据的命令行工具  
   > 平台：Windows / Linux / Mac / CLI工具
 - [beilunyang/openhongguo](https://github.com/beilunyang/openhongguo) — 红果短剧的非官方匿名 SDK，提供 Go、Node.js、Android、iOS、React Native 和 Flutter 版本，附命令行演示程序 ohg CLI  
-  <sub>`Go` · ⭐723</sub>  
+  <sub>`Go` · ⭐725</sub>  
   > 功能：红果短剧的非官方 SDK，支持多端和命令行  
   > 平台：安卓 / iOS / Windows / Linux / Mac / CLI工具
 - [Peteroooooooo/remote-control](https://github.com/Peteroooooooo/remote-control) — Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS).  
-  <sub>`Rust` · ⭐652</sub>  
+  <sub>`Rust` · ⭐672</sub>  
   > 功能：免账号跨平台远程桌面、终端与 AI Agent  
   > 平台：安卓 / iOS / Windows / Linux / Mac
 - [ok-oldking/ok-use](https://github.com/ok-oldking/ok-use) — Cheaper and faster than built-in computer use, supports UAC window, and background operations  
-  <sub>`Python` · ⭐130</sub>  
+  <sub>`Python` · ⭐133</sub>  
   > 功能：比内置 computer use 更便宜快的方案，支持 UAC  
   > 平台：Windows
 - [zsh-cn/ghx](https://github.com/zsh-cn/ghx) — GitHub加速工具  
@@ -469,28 +469,31 @@
 ## 浏览器与界面增强
 
 - [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) — GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)  
-  <sub>`JavaScript` · ⭐41497</sub>  
+  <sub>`JavaScript` · ⭐41556</sub>  
   > 功能：GitHub 界面汉化用户脚本  
   > 平台：扩展
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general b…  
-  <sub>`JavaScript` · ⭐33617</sub>  
+  <sub>`JavaScript` · ⭐33633</sub>  
   > 功能：把任意网站变成 CLI，自动化已登录的 Chrome  
   > 平台：Windows / Linux / Mac / 扩展 / CLI工具
 - [itorr/nbnhhsh](https://github.com/itorr/nbnhhsh) — 😩「能不能好好说话？」 拼音首字母缩写翻译工具  
-  <sub>`JavaScript` · ⭐6301</sub>  
+  <sub>`JavaScript` · ⭐6302</sub>  
   > 功能：把拼音首字母缩写翻译成人话的工具  
   > 平台：扩展
-- [setube/github-chinese](https://github.com/setube/github-chinese) — 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari）  
-  <sub>`TypeScript` · ⭐2832</sub>  
+- [setube/github-chinese](https://github.com/setube/github-chinese) — 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色、中英对照、存储库分组（Chrome、Edge、Firefox、Safari）  
+  <sub>`TypeScript` · ⭐2866</sub>  
   > 功能：GitHub 界面繁简中文翻译浏览器扩展  
   > 平台：扩展
 
 ## 其他
 
 - [public-apis/public-apis](https://github.com/public-apis/public-apis) — A collective list of free APIs  
-  <sub>`Python` · ⭐505458</sub>  
+  <sub>`Python` · ⭐505530</sub>  
   > 功能：免费公开 API 的汇总清单  
   > 平台：网页在线
+- [azakhary/humanoit](https://github.com/azakhary/humanoit) — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.  
+  <sub>`JavaScript` · ⭐4175</sub>  
+  > 功能：待补充
 - [benilla-dev/benilla](https://github.com/benilla-dev/benilla) — A complete World of Warcraft 1.12.1 client, written from scratch in Rust and Bevy  
   <sub>`Rust` · ⭐1010</sub>  
   > 功能：用 Rust 从零重写的魔兽世界 1.12.1 客户端  
@@ -511,4 +514,4 @@
 
 ---
 
-<sub>共 112 个项目 · 最后更新：2026-12-19 20:11 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
+<sub>共 113 个项目 · 最后更新：2026-12-20 09:24 (UTC+8) · 由 [classify.py](scripts/classify.py) 自动生成</sub>
